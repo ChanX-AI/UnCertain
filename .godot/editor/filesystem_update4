@@ -20,3 +20,6 @@ res://resources/weapons/weapon_data.gd
 res://resources/weapons/weapon_pistol.tres
 res://src/entities/entity.tscn
 res://src/weapon/fist.gd
+res://src/ui/main_screen/main_screen.tscn
+res://src/ui/main_screen/main_screen.gd
+res://game_manager.gd

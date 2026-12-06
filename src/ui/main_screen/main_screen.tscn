@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://fxtgofmpopeo"]
+
+[ext_resource type="FontFile" uid="uid://kfh6ooeul77g" path="res://assets/font/Bake Soda.otf" id="1_sa75v"]
+[ext_resource type="Script" uid="uid://ryubthyonpp2" path="res://src/ui/main_screen/main_screen.gd" id="1_snvk5"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ru5r2"]
+font = ExtResource("1_sa75v")
+font_size = 96
+font_color = Color(0.74509805, 0.16078432, 0.1882353, 1)
+outline_size = 20
+outline_color = Color(0.096204735, 0.09620475, 0.096204735, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s7rlf"]
+bg_color = Color(0.6, 0.101960786, 0.6, 0.29803923)
+
+[sub_resource type="LabelSettings" id="LabelSettings_s7rlf"]
+font_size = 54
+font_color = Color(0.21568628, 1, 1, 1)
+
+[node name="MainScreen" type="Control" unique_id=1931526671]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_snvk5")
+
+[node name="Label" type="Label" parent="." unique_id=1113592520]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "UnCertain"
+label_settings = SubResource("LabelSettings_ru5r2")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1222109110]
+custom_minimum_size = Vector2(200, 100)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.4392361
+anchor_top = 0.82253087
+anchor_right = 0.578125
+anchor_bottom = 0.91512346
+offset_left = -20.0
+offset_top = -40.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_s7rlf")
+metadata/_edit_use_anchors_ = true
+
+[node name="Button" type="Button" parent="PanelContainer" unique_id=556339071]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="PanelContainer/Button" unique_id=281737352]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Enter"
+label_settings = SubResource("LabelSettings_s7rlf")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="PanelContainer/Button" to="." method="_on_button_pressed"]

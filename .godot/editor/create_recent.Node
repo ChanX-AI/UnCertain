@@ -1,5 +1,7 @@
-Node
+Label
+Button
 PanelContainer
+Node
 TextureButton
 Control
 TextureRect
@@ -10,5 +12,3 @@ VirtualJoystick
 TouchScreenButton
 HScrollBar
 CollisionShape2D
-Area2D
-Node2D
