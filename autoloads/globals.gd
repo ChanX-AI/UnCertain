@@ -6,6 +6,9 @@ signal remove_weapon_icon(weapon: Weapon)
 signal weapon_icon_pressed(btn: WeaponPickButton)
 signal add_to_inventory(item: Node2D)
 signal weapon_switch_pressed
+signal current_weapon_dropped
+
+@onready var player: Player
 
 var current_weapon: Weapon
 
@@ -24,5 +27,8 @@ func emit_add_to_inventory(item: Node2D) -> void:
 	
 func emit_weapon_switch_pressed() -> void:
 	weapon_switch_pressed.emit()
+	
+func emit_current_weapon_dropped() -> void:
+	current_weapon_dropped.emit()
 	
 	

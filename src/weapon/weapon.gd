@@ -18,6 +18,7 @@ func _on_pickup_area_body_exited(body: Node2D) -> void:
 func enable() -> void:
 	set_deferred("monitoring", true)
 	collision_shape_2d.set_deferred("disabled", false)
+	# global_position = Globals.player.global_position
 	show()
 		
 func disable() -> void:

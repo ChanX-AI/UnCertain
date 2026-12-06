@@ -16,3 +16,7 @@ res://resources/weapons/fist.tres
 res://src/weapon/fist.tscn
 res://src/weapon/sub_machine_gun.tscn
 res://resources/weapons/sub_machine_gun.tres
+res://resources/weapons/weapon_data.gd
+res://resources/weapons/weapon_pistol.tres
+res://src/entities/entity.tscn
+res://src/weapon/fist.gd

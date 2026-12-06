@@ -14,6 +14,7 @@ func _ready() -> void:
 	Globals.show_weapon_icon.connect(show_weapon_icon)
 	Globals.remove_weapon_icon.connect(remove_weapon_icon)
 	Globals.weapon_icon_pressed.connect(weapon_icon_pressed)
+	Globals.current_weapon_dropped.connect(change_current_weapon_texture)
 
 			
 func show_weapon_icon(weapon: Weapon) -> void:
@@ -41,4 +42,7 @@ func weapon_icon_pressed(btn: WeaponPickButton) -> void:
 func _on_texture_button_pressed() -> void:
 	Globals.emit_weapon_switch_pressed()
 	if Globals.current_weapon:
-		current_weapon_texture.texture = Globals.current_weapon.weapon_stats.icon
+		change_current_weapon_texture()
+		
+func change_current_weapon_texture() -> void:
+	current_weapon_texture.texture = Globals.current_weapon.weapon_stats.icon
