@@ -55,9 +55,11 @@ script = ExtResource("1_nijwv")
 [node name="MovementJoystick" type="VirtualJoystick" parent="." unique_id=629403678]
 modulate = Color(0.3254902, 0.13725491, 1, 1)
 layout_mode = 1
-anchors_preset = 2
-anchor_top = 1.0
-anchor_bottom = 1.0
+anchors_preset = -1
+anchor_left = 0.047743056
+anchor_top = 0.9197531
+anchor_right = 0.047743056
+anchor_bottom = 0.9197531
 offset_top = -200.0
 offset_right = 200.0
 grow_vertical = 0
@@ -67,14 +69,15 @@ action_left = &"move_left"
 action_right = &"move_right"
 action_up = &"move_up"
 action_down = &"move_down"
+metadata/_edit_use_anchors_ = true
 
 [node name="FireJoystick" type="VirtualJoystick" parent="." unique_id=1420308790]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.7907986
-anchor_top = 0.5447531
-anchor_right = 0.84079856
-anchor_bottom = 0.5947531
+anchor_left = 0.7855903
+anchor_top = 0.5648148
+anchor_right = 0.8355902
+anchor_bottom = 0.6148148
 offset_bottom = 20.0
 grow_horizontal = 0
 grow_vertical = 2
@@ -95,8 +98,10 @@ layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
-offset_left = -40.0
-offset_bottom = 40.0
+offset_left = -232.0
+offset_top = 42.0
+offset_right = -32.0
+offset_bottom = 112.0
 grow_horizontal = 0
 theme_override_styles/panel = SubResource("StyleBoxFlat_ni32b")
 
