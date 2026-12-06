@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://2d4va7qcd14f"]
+
+[ext_resource type="Script" uid="uid://cglv8jwo3stbd" path="res://src/weapon/weapon.gd" id="1_t3ip1"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bmhl7"]
+radius = 60.0
+
+[node name="WeaponBase" type="Node2D" unique_id=486378128]
+script = ExtResource("1_t3ip1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1645891898]
+z_index = 1
+scale = Vector2(0.35, 0.35)
+
+[node name="PickupArea" type="Area2D" parent="." unique_id=2118986243]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PickupArea" unique_id=585374201]
+shape = SubResource("CircleShape2D_bmhl7")
+
+[connection signal="body_entered" from="PickupArea" to="." method="_on_pickup_area_body_entered"]
+[connection signal="body_exited" from="PickupArea" to="." method="_on_pickup_area_body_exited"]

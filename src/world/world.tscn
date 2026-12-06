@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://cxql46ewy4htc"]
+
+[ext_resource type="Texture2D" uid="uid://cy4xfx762bxgb" path="res://assets/sprites/BG.png" id="1_6fy3g"]
+[ext_resource type="Script" uid="uid://b5ayfecjgc4wt" path="res://src/world/world.gd" id="1_l0av5"]
+[ext_resource type="Texture2D" uid="uid://ov4fmsbglo55" path="res://assets/sprites/Map.png" id="2_jte2u"]
+[ext_resource type="PackedScene" uid="uid://gjfdaw3vg0n5" path="res://src/entities/player/player.tscn" id="3_jte2u"]
+[ext_resource type="PackedScene" uid="uid://dv2ebgqk2qo7l" path="res://src/ui/game_hud/game_hud.tscn" id="4_bsf3i"]
+[ext_resource type="PackedScene" uid="uid://ccwev5ey8gqt0" path="res://src/weapon/pistol.tscn" id="5_43c6p"]
+[ext_resource type="PackedScene" uid="uid://c0crjjjwys1a8" path="res://src/weapon/sub_machine_gun.tscn" id="7_5kmgb"]
+
+[node name="World" type="Node2D" unique_id=982140654]
+script = ExtResource("1_l0av5")
+
+[node name="Visuals" type="Node2D" parent="." unique_id=961762446]
+z_index = -1
+
+[node name="Background" type="Sprite2D" parent="Visuals" unique_id=1210141432]
+texture = ExtResource("1_6fy3g")
+centered = false
+
+[node name="Map" type="Sprite2D" parent="Visuals" unique_id=1995597722]
+position = Vector2(475, 765)
+texture = ExtResource("2_jte2u")
+centered = false
+
+[node name="Player" parent="." unique_id=1579212582 instance=ExtResource("3_jte2u")]
+position = Vector2(956, 1031)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2049067725]
+
+[node name="GameHUD" parent="CanvasLayer" unique_id=1120253077 instance=ExtResource("4_bsf3i")]
+
+[node name="Pistol" parent="." unique_id=486378128 instance=ExtResource("5_43c6p")]
+position = Vector2(1187, 1014)
+
+[node name="SubMachineGun" parent="." unique_id=1369871061 instance=ExtResource("7_5kmgb")]
+position = Vector2(1158, 996)

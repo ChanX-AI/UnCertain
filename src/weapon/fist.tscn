@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://b7ljojhq6scxg"]
+
+[ext_resource type="PackedScene" uid="uid://2d4va7qcd14f" path="res://src/weapon/weapon_base.tscn" id="1_0aayu"]
+[ext_resource type="Resource" uid="uid://dj4oc7lnugqmr" path="res://resources/weapons/fist.tres" id="2_ktxv4"]
+
+[node name="Fist" unique_id=486378128 instance=ExtResource("1_0aayu")]
+weapon_stats = ExtResource("2_ktxv4")

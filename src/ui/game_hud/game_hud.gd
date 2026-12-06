@@ -1,0 +1,44 @@
+class_name GameHUD
+extends Control
+
+const WEAPON_PICK_BUTON = preload("uid://bfta4xejqppj1")
+
+@onready var weapon_panel: PanelContainer = $WeaponPanel
+@onready var h_box_container: HBoxContainer = $WeaponPanel/ScrollContainer/HBoxContainer
+@onready var current_weapon_texture: TextureRect = $WeaponIndicator/PanelContainer/TextureRect
+
+var weapon_buttons: Dictionary = {}
+
+func _ready() -> void:
+	weapon_panel.hide()
+	Globals.show_weapon_icon.connect(show_weapon_icon)
+	Globals.remove_weapon_icon.connect(remove_weapon_icon)
+	Globals.weapon_icon_pressed.connect(weapon_icon_pressed)
+
+			
+func show_weapon_icon(weapon: Weapon) -> void:
+	var weapon_btn := WEAPON_PICK_BUTON.instantiate()
+	weapon_btn.texture_normal = weapon.weapon_stats.icon
+	h_box_container.add_child(weapon_btn)
+	weapon_buttons[weapon] = weapon_btn
+	weapon_panel.show()
+	
+func remove_weapon_icon(weapon: Weapon) -> void:
+	if weapon_buttons.has(weapon):
+		weapon_buttons[weapon].queue_free()
+		weapon_buttons.erase(weapon)
+	
+	if weapon_buttons.is_empty():
+		weapon_panel.hide()
+		
+func weapon_icon_pressed(btn: WeaponPickButton) -> void:
+	for weapon in weapon_buttons:
+		if btn == weapon_buttons[weapon]:
+			remove_weapon_icon(weapon)
+			Globals.emit_add_to_inventory(weapon)
+	
+
+func _on_texture_button_pressed() -> void:
+	Globals.emit_weapon_switch_pressed()
+	if Globals.current_weapon:
+		current_weapon_texture.texture = Globals.current_weapon.weapon_stats.icon

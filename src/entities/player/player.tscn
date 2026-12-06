@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://gjfdaw3vg0n5"]
+
+[ext_resource type="PackedScene" uid="uid://co2vqpvn35gra" path="res://src/entities/entity.tscn" id="1_4m8ck"]
+[ext_resource type="Script" uid="uid://bwsxnxyq42jqd" path="res://src/entities/player/player.gd" id="2_muk8e"]
+[ext_resource type="Texture2D" uid="uid://cproxhccob85g" path="res://assets/sprites/Players/Player_1.png" id="2_vt6n5"]
+[ext_resource type="PackedScene" uid="uid://b6myhh11yjx0q" path="res://src/components/inventory/inventory.tscn" id="4_wrxq6"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_led7y"]
+radius = 25.0
+height = 60.0
+
+[node name="Player" unique_id=1579212582 instance=ExtResource("1_4m8ck")]
+script = ExtResource("2_muk8e")
+
+[node name="Sprite" parent="Visuals" parent_id_path=PackedInt32Array(2042014834) index="0" unique_id=914631749]
+position = Vector2(2, -84)
+texture = ExtResource("2_vt6n5")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=402457249]
+position = Vector2(0, -44)
+shape = SubResource("CapsuleShape2D_led7y")
+
+[node name="Camera2D" type="Camera2D" parent="." index="2" unique_id=732814462]
+limit_left = 0
+limit_top = 0
+limit_right = 2000
+limit_bottom = 2000
+limit_smoothed = true
+
+[node name="Inventory" parent="." index="3" unique_id=1024496979 instance=ExtResource("4_wrxq6")]
+
+[node name="WeaponContainer" type="Node" parent="." index="4" unique_id=1947397650]

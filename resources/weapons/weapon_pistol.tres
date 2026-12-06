@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://cq14ufmv0ser1"]
+
+[ext_resource type="Texture2D" uid="uid://ctbl7s5o37g7v" path="res://assets/sprites/Weapons/Icons/weapon_pistol_icon.png" id="1_tl0dt"]
+[ext_resource type="Script" uid="uid://c4eiqnqw1flkg" path="res://resources/weapons/weapon_data.gd" id="1_wauff"]
+
+[resource]
+script = ExtResource("1_wauff")
+name = "Pistol"
+icon = ExtResource("1_tl0dt")
+accuracy = 80.0
+weight = 30.0
+metadata/_custom_type_script = "uid://c4eiqnqw1flkg"

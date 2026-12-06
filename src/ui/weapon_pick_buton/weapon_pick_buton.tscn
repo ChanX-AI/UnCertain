@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bfta4xejqppj1"]
+
+[ext_resource type="Script" uid="uid://bg4kdvu3oid71" path="res://src/ui/weapon_pick_buton/weapon_pick_buton.gd" id="1_dxr2q"]
+[ext_resource type="Texture2D" uid="uid://ctbl7s5o37g7v" path="res://assets/sprites/Weapons/Icons/weapon_pistol_icon.png" id="1_lavvv"]
+
+[node name="WeaponPickButton" type="TextureButton" unique_id=1834121833]
+custom_minimum_size = Vector2(70, 70)
+offset_right = 40.0
+offset_bottom = 40.0
+texture_normal = ExtResource("1_lavvv")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("1_dxr2q")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

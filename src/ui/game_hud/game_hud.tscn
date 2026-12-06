@@ -1,0 +1,159 @@
+[gd_scene format=3 uid="uid://dv2ebgqk2qo7l"]
+
+[ext_resource type="Script" uid="uid://bwjk2lsaalcrh" path="res://src/ui/game_hud/game_hud.gd" id="1_nijwv"]
+[ext_resource type="Texture2D" uid="uid://cyh23wqn8vcac" path="res://assets/sprites/Weapons/Icons/weapon_punch_icon.png" id="2_nijwv"]
+[ext_resource type="Texture2D" uid="uid://5qsdr8kgiqe3" path="res://assets/sprites/Weapons/Icons/weapon_smg_icon.png" id="3_ni32b"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nijwv"]
+texture = ExtResource("2_nijwv")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ehw7q"]
+texture = ExtResource("2_nijwv")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ni32b"]
+bg_color = Color(0.18359032, 0.1835905, 0.18359038, 0.59607846)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.03839716, 0.038397178, 0.0383971, 1)
+corner_detail = 9
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s7wsd"]
+bg_color = Color(0.20152655, 0.20152661, 0.20152646, 0.05490196)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.95686275, 0.96862745, 0.9411765, 1)
+corner_radius_top_left = 30
+corner_radius_top_right = 30
+corner_radius_bottom_right = 30
+corner_radius_bottom_left = 30
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s7rlf"]
+bg_color = Color(0.6, 0.6, 0.6, 0.14901961)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[node name="GameHUD" type="Control" unique_id=1120253077]
+z_index = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_nijwv")
+
+[node name="MovementJoystick" type="VirtualJoystick" parent="." unique_id=629403678]
+modulate = Color(0.3254902, 0.13725491, 1, 1)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -200.0
+offset_right = 200.0
+grow_vertical = 0
+action_left = &"move_left"
+action_right = &"move_right"
+action_up = &"move_up"
+action_down = &"move_down"
+
+[node name="FireJoystick" type="VirtualJoystick" parent="." unique_id=1420308790]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.85
+anchor_top = 0.45
+anchor_right = 0.9
+anchor_bottom = 0.5
+offset_bottom = 20.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_styles/normal_joystick = SubResource("StyleBoxTexture_nijwv")
+theme_override_styles/pressed_tip = SubResource("StyleBoxTexture_ehw7q")
+joystick_size = 50.0
+clampzone_ratio = 0.29
+action_left = &"fire_left"
+action_right = &"fire_right"
+action_up = &"fire_up"
+action_down = &"fire_down"
+
+[node name="WeaponPanel" type="PanelContainer" parent="." unique_id=420472213]
+custom_minimum_size = Vector2(200, 70)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 40.0
+grow_horizontal = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ni32b")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="WeaponPanel" unique_id=1913906236]
+layout_mode = 2
+vertical_scroll_mode = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="WeaponPanel/ScrollContainer" unique_id=901249606]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="WeaponIndicator" type="Control" parent="." unique_id=114435332]
+custom_minimum_size = Vector2(300, 100)
+layout_mode = 1
+anchor_left = 0.3923611
+anchor_top = 0.044753086
+anchor_right = 0.6180556
+anchor_bottom = 0.13734567
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 40.0
+grow_horizontal = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="PanelContainer" type="PanelContainer" parent="WeaponIndicator" unique_id=929580255]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_s7wsd")
+
+[node name="TextureRect" type="TextureRect" parent="WeaponIndicator/PanelContainer" unique_id=1989862873]
+layout_mode = 2
+texture = ExtResource("2_nijwv")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="WeaponSwitchButton" type="PanelContainer" parent="." unique_id=450153649]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.9861111
+anchor_top = 0.42592594
+anchor_right = 0.9861111
+anchor_bottom = 0.42592594
+offset_left = -50.0
+offset_top = -25.0
+offset_bottom = 25.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_s7rlf")
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureButton" type="TextureButton" parent="WeaponSwitchButton" unique_id=1858463724]
+layout_mode = 2
+texture_normal = ExtResource("3_ni32b")
+ignore_texture_size = true
+stretch_mode = 5
+
+[connection signal="pressed" from="WeaponSwitchButton/TextureButton" to="." method="_on_texture_button_pressed"]

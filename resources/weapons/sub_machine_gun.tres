@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://cmtfqn8s4oaac"]
+
+[ext_resource type="Script" uid="uid://c4eiqnqw1flkg" path="res://resources/weapons/weapon_data.gd" id="1_8k1i3"]
+[ext_resource type="Texture2D" uid="uid://c2y5upwgfl7p4" path="res://assets/sprites/Weapons/Range/WeaponSMG.png" id="1_43m1x"]
+
+[resource]
+script = ExtResource("1_8k1i3")
+name = "Sub Machine Gun"
+icon = ExtResource("1_43m1x")
+damage = 20.0
+rate_of_fire = 40.0
+weight = 70.0
+metadata/_custom_type_script = "uid://c4eiqnqw1flkg"

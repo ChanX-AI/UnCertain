@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://co2vqpvn35gra"]
+
+[ext_resource type="Texture2D" uid="uid://devt2xbk78rej" path="res://assets/sprites/shadow.png" id="1_2ol82"]
+
+[node name="Entity" type="CharacterBody2D" unique_id=1579212582]
+
+[node name="Visuals" type="Node2D" parent="." unique_id=2042014834]
+z_index = 2
+scale = Vector2(0.5, 0.5)
+
+[node name="Sprite" type="Sprite2D" parent="Visuals" unique_id=914631749]
+
+[node name="Shadow" type="Sprite2D" parent="Visuals" unique_id=1895243247]
+modulate = Color(0, 0, 0, 0.47843137)
+texture = ExtResource("1_2ol82")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=402457249]
