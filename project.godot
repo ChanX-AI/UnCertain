@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="UnCertain"
-run/main_scene="uid://cxql46ewy4htc"
+run/main_scene="uid://fxtgofmpopeo"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
