@@ -1,6 +1,6 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796574367
-export_presets.cfg::TextFile::-1::1796564258::0::1::::<><><>0<>0<><>::
+::res://::1796661455
+export_presets.cfg::TextFile::-1::1796574531::0::1::::<><><>0<>0<><>::
 game_manager.gd::GDScript::3971852711517327964::1796563870::0::1::::<>Node<><>0<>0<><>::
 icon.svg::CompressedTexture2D::7085967034585414841::1796550895::1796550984::1::::<><><>0<>0<>3d692e626d34576ba87bc1a5b333801c<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 README.md::TextFile::-1::1796550894::0::1::::<><><>0<>0<><>::
@@ -85,10 +85,10 @@ WeaponShotgun.png::CompressedTexture2D::7024380308258801515::1796550894::1796550
 WeaponSMG.png::CompressedTexture2D::6719343259487316355::1796550894::1796550984::1::::<><><>0<>0<>021afdb7393221911845b536ae3c020f<>res://.godot/imported/WeaponSMG.png-0bb94804a8aac39ff943aade4cb82412.ctex::
 ::res://autoloads/::1796574345
 globals.gd::GDScript::8097716962105509661::1796574345::0::1::::Global<>Node<><>0<>0<><>::
-::res://export/::1796564258
-index.apple-touch-icon.png::CompressedTexture2D::8293568491549632909::1796564258::1796561445::1::::<><><>0<>0<>5ff6a5c919fba592ae2ab9517dcf447c<>res://.godot/imported/index.apple-touch-icon.png-2786902287ee3c081d87ddba9fd253fe.ctex::
-index.icon.png::CompressedTexture2D::9087444148260648356::1796564258::1796561445::1::::<><><>0<>0<>fd57535035764f1545948eed6152eb99<>res://.godot/imported/index.icon.png-3b121a4922cb9cfa20e3529a349a6f72.ctex::
-index.png::CompressedTexture2D::9141159362225218410::1796564258::1796561445::1::::<><><>0<>0<>0d237e784410ed824f6c993d900ad08e<>res://.godot/imported/index.png-de14850a4c2320eaddca8799ea52db2b.ctex::
+::res://export/::1796574533
+index.apple-touch-icon.png::CompressedTexture2D::8293568491549632909::1796574533::1796561445::1::::<><><>0<>0<>5ff6a5c919fba592ae2ab9517dcf447c<>res://.godot/imported/index.apple-touch-icon.png-2786902287ee3c081d87ddba9fd253fe.ctex::
+index.icon.png::CompressedTexture2D::9087444148260648356::1796574533::1796561445::1::::<><><>0<>0<>fd57535035764f1545948eed6152eb99<>res://.godot/imported/index.icon.png-3b121a4922cb9cfa20e3529a349a6f72.ctex::
+index.png::CompressedTexture2D::9141159362225218410::1796574533::1796561445::1::::<><><>0<>0<>0d237e784410ed824f6c993d900ad08e<>res://.godot/imported/index.png-de14850a4c2320eaddca8799ea52db2b.ctex::
 ::res://resources/::1796550895
 ::res://resources/weapons/::1796574345
 fist.tres::Resource/WeaponData::7851683906533563577::1796551167::0::1::::<><><>0<>0<><>::uid://cyh23wqn8vcac::::res://assets/sprites/Weapons/Icons/weapon_punch_icon.png<>uid://c4eiqnqw1flkg::::res://resources/weapons/weapon_data.gd
@@ -106,9 +106,9 @@ entity.tscn::PackedScene::5812527828149252970::1796550895::0::1::::<><><>0<>0<><
 player.gd::GDScript::3969154995336433775::1796560959::0::1::::Player<>CharacterBody2D<><>0<>0<><>::
 player.tscn::PackedScene::440021439246496572::1796574345::0::1::::<><><>0<>0<><>::uid://co2vqpvn35gra::::res://src/entities/entity.tscn<>uid://bwsxnxyq42jqd::::res://src/entities/player/player.gd<>uid://cproxhccob85g::::res://assets/sprites/Players/Player_1.png<>uid://b6myhh11yjx0q::::res://src/components/inventory/inventory.tscn
 ::res://src/ui/::1796562693
-::res://src/ui/game_hud/::1796574345
+::res://src/ui/game_hud/::1796574754
 game_hud.gd::GDScript::3949810635443214633::1796574345::0::1::::GameHUD<>Control<><>0<>0<><>::
-game_hud.tscn::PackedScene::8689210960950620915::1796574345::0::1::::<><><>0<>0<><>::uid://bwjk2lsaalcrh::::res://src/ui/game_hud/game_hud.gd<>uid://cyh23wqn8vcac::::res://assets/sprites/Weapons/Icons/weapon_punch_icon.png<>uid://5qsdr8kgiqe3::::res://assets/sprites/Weapons/Icons/weapon_smg_icon.png
+game_hud.tscn::PackedScene::8689210960950620915::1796574754::0::1::::<><><>0<>0<><>::uid://bwjk2lsaalcrh::::res://src/ui/game_hud/game_hud.gd<>uid://cyh23wqn8vcac::::res://assets/sprites/Weapons/Icons/weapon_punch_icon.png<>uid://5qsdr8kgiqe3::::res://assets/sprites/Weapons/Icons/weapon_smg_icon.png
 ::res://src/ui/main_screen/::1796564244
 main_screen.gd::GDScript::1243972543460190685::1796563992::0::1::::<>Control<><>0<>0<><>::
 main_screen.tscn::PackedScene::399589987776290930::1796564244::0::1::::<><><>0<>0<><>::uid://kfh6ooeul77g::::res://assets/font/Bake Soda.otf<>uid://ryubthyonpp2::::res://src/ui/main_screen/main_screen.gd
