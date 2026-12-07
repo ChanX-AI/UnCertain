@@ -6,11 +6,17 @@ signal remove_weapon_icon(weapon: Weapon)
 signal weapon_icon_pressed(btn: WeaponPickButton)
 signal add_to_inventory(item: Node2D)
 signal weapon_switch_pressed
-signal current_weapon_dropped
+signal current_weapon_indicator_changed
 
 @onready var player: Player
+var WORLD_SCENE = preload("uid://cxql46ewy4htc").instantiate()
 
 var current_weapon: Weapon
+var weapons_list = {
+	"Fist": preload("uid://b7ljojhq6scxg").instantiate(),
+	"Pistol": preload("uid://ccwev5ey8gqt0").instantiate(),
+	"SMG": preload("uid://c0crjjjwys1a8").instantiate()
+}
 
 
 func emit_show_weapon_icon(weapon: Weapon) -> void:
@@ -28,7 +34,8 @@ func emit_add_to_inventory(item: Node2D) -> void:
 func emit_weapon_switch_pressed() -> void:
 	weapon_switch_pressed.emit()
 	
-func emit_current_weapon_dropped() -> void:
-	current_weapon_dropped.emit()
+func emit_current_weapon_indicator_changed() -> void:
+	current_weapon_indicator_changed.emit()
+	
 	
 	

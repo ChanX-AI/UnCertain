@@ -1,43 +1,34 @@
 class_name Inventory
 extends Node
 
-enum ItemType { WEAPON }
-
-var FistScene = preload("uid://b7ljojhq6scxg").instantiate()
-
-static var inventory: Dictionary[ItemType, Array] = {}
-static var current_weapon_index: int = 0
-const WEAPONS_MAX_SIZE := 3
+var weapon_container: Array[Weapon] = []
+const MAX_WEAPONS_SIZE := 3
+var weapon_pointer: int = 0
 
 func _ready() -> void:
+	weapon_container = [Globals.weapons_list["Fist"]]
 	Globals.add_to_inventory.connect(add_item)
 	Globals.weapon_switch_pressed.connect(switch_weapon)
-	inventory[ItemType.WEAPON] = [FistScene]
-	Globals.current_weapon = inventory[ItemType.WEAPON][0]
 
-func add_item(item: Node2D):
+func add_item(item: Node2D) -> void:
 	if item is Weapon:
-		if inventory[ItemType.WEAPON].size() == WEAPONS_MAX_SIZE:
-			if current_weapon_index == 0:
-				remove_item(inventory[ItemType.WEAPON][-1])
+		if weapon_container.size() != MAX_WEAPONS_SIZE:
+			weapon_container.append(Globals.weapons_list[item.weapon_data.name])
+		else:
+			if weapon_pointer == 0:
+				weapon_container[-1] = Globals.weapons_list[item.weapon_data.name]
 			else:
-				remove_item(inventory[ItemType.WEAPON][current_weapon_index])
-				inventory[ItemType.WEAPON].append(item)
-				Globals.current_weapon = inventory[ItemType.WEAPON][current_weapon_index]
-				Globals.emit_current_weapon_dropped()
-		if inventory[ItemType.WEAPON].size() != WEAPONS_MAX_SIZE: inventory[ItemType.WEAPON].append(item)
-		item.disable()
-		
-func remove_item(item: Node2D):
-	if item is Weapon:
-		if inventory[ItemType.WEAPON].has(item):
-			inventory[ItemType.WEAPON].erase(item)
-			item.enable()
-		
+				var new_weapon = Globals.weapons_list[weapon_container[weapon_pointer].weapon_data.name]
+				new_weapon.global_position =  Globals.player.global_position
+				Globals.WORLD_SCENE.add_child(new_weapon)
+				weapon_container[weapon_pointer] = Globals.weapons_list[item.weapon_data.name]
+				Globals.current_weapon = weapon_container[weapon_pointer]
+				Globals.emit_current_weapon_indicator_changed()
+		item.queue_free()
+				
 func switch_weapon() -> void:
-	var weapons = inventory[ItemType.WEAPON]
-	current_weapon_index = (current_weapon_index + 1) % weapons.size()
-	Globals.current_weapon = weapons[current_weapon_index]
+	weapon_pointer = (weapon_pointer + 1) % weapon_container.size()
+	Globals.current_weapon = weapon_container[weapon_pointer]
 		
 	
 	

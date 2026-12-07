@@ -5,7 +5,7 @@
 
 [resource]
 script = ExtResource("1_8k1i3")
-name = "Sub Machine Gun"
+name = "SMG"
 icon = ExtResource("1_43m1x")
 damage = 20.0
 rate_of_fire = 40.0

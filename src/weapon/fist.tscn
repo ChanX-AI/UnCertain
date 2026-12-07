@@ -4,4 +4,4 @@
 [ext_resource type="Resource" uid="uid://dj4oc7lnugqmr" path="res://resources/weapons/fist.tres" id="2_ktxv4"]
 
 [node name="Fist" unique_id=486378128 instance=ExtResource("1_0aayu")]
-weapon_stats = ExtResource("2_ktxv4")
+weapon_data = ExtResource("2_ktxv4")

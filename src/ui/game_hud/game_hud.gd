@@ -14,12 +14,11 @@ func _ready() -> void:
 	Globals.show_weapon_icon.connect(show_weapon_icon)
 	Globals.remove_weapon_icon.connect(remove_weapon_icon)
 	Globals.weapon_icon_pressed.connect(weapon_icon_pressed)
-	Globals.current_weapon_dropped.connect(change_current_weapon_texture)
-
+	Globals.current_weapon_indicator_changed.connect(change_current_weapon_texture)
 			
 func show_weapon_icon(weapon: Weapon) -> void:
 	var weapon_btn := WEAPON_PICK_BUTON.instantiate()
-	weapon_btn.texture_normal = weapon.weapon_stats.icon
+	weapon_btn.texture_normal = weapon.weapon_data.icon
 	h_box_container.add_child(weapon_btn)
 	weapon_buttons[weapon] = weapon_btn
 	weapon_panel.show()
@@ -39,10 +38,10 @@ func weapon_icon_pressed(btn: WeaponPickButton) -> void:
 			Globals.emit_add_to_inventory(weapon)
 	
 
-func _on_texture_button_pressed() -> void:
+func _on_texture_button_pressed() -> void: # weapon switch pressed
 	Globals.emit_weapon_switch_pressed()
 	if Globals.current_weapon:
 		change_current_weapon_texture()
 		
 func change_current_weapon_texture() -> void:
-	current_weapon_texture.texture = Globals.current_weapon.weapon_stats.icon
+	current_weapon_texture.texture = Globals.current_weapon.weapon_data.icon

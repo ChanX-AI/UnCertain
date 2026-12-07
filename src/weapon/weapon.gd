@@ -4,7 +4,7 @@ extends Node2D
 @onready var pickup_area: Area2D = $PickupArea
 @onready var collision_shape_2d: CollisionShape2D = $PickupArea/CollisionShape2D
 
-@export var weapon_stats: WeaponData
+@export var weapon_data: WeaponData
 
 func _on_pickup_area_body_entered(body: Node2D) -> void:
 	if body is Player:
