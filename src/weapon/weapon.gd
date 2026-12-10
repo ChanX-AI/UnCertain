@@ -3,6 +3,7 @@ extends Node2D
 
 @onready var pickup_area: Area2D = $PickupArea
 @onready var collision_shape_2d: CollisionShape2D = $PickupArea/CollisionShape2D
+@onready var sprite_2d: Sprite2D = $Sprite2D
 
 @export var weapon_data: WeaponData
 

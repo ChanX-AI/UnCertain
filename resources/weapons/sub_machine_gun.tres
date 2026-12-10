@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://cmtfqn8s4oaac"]
 
 [ext_resource type="Script" uid="uid://c4eiqnqw1flkg" path="res://resources/weapons/weapon_data.gd" id="1_8k1i3"]
-[ext_resource type="Texture2D" uid="uid://c2y5upwgfl7p4" path="res://assets/sprites/Weapons/Range/WeaponSMG.png" id="1_43m1x"]
+[ext_resource type="Texture2D" uid="uid://5qsdr8kgiqe3" path="res://assets/sprites/Weapons/Icons/weapon_smg_icon.png" id="1_43m1x"]
 
 [resource]
 script = ExtResource("1_8k1i3")
