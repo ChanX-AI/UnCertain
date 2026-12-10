@@ -38,16 +38,9 @@ func rotate_weapon() -> void:
 	var angle_deg = rad_to_deg(angle)
 	weapon_container.rotation = angle
 	
-	'''if 0 < angle_deg and angle_deg <= 90:
-		return
-	elif 90 < angle_deg and angle_deg <= 180:
-		weapon_container.position.x = -_aim_x
-		weapon_container.scale.y = -1'''
-		
-	if 90 <= angle_deg and angle_deg <= 180:
-		weapon_container.scale.y = -1
-	else:
+	if (0 < angle_deg and angle_deg <= 90) or (-90 < angle_deg and angle_deg <= 0):
 		weapon_container.scale.y = 1
-	
+	elif (90 < angle_deg and angle_deg <= 180) or (-180 < angle_deg and angle_deg <= -90):
+		weapon_container.scale.y = -1
 		
 		
