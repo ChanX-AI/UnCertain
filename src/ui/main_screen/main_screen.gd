@@ -9,7 +9,7 @@ func _on_button_pressed() -> void:
                 canvas.requestFullscreen().then(() => {
                     if (screen.orientation &&
                         screen.orientation.lock) {
-                        screen.orientation.lock("landscape")
+						screen.orientation.lock("landscape")
                             .catch(() => {});
                     }
                 }).catch(() => {});

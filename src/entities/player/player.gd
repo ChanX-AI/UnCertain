@@ -1,8 +1,6 @@
 class_name Player
 extends CharacterBody2D
 
-@onready var weapon_container: Node = $WeaponContainer
-
 @export var move_speed := 300.0
 
 func _ready() -> void:

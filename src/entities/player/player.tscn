@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://bwsxnxyq42jqd" path="res://src/entities/player/player.gd" id="2_muk8e"]
 [ext_resource type="Texture2D" uid="uid://cproxhccob85g" path="res://assets/sprites/Players/Player_1.png" id="2_vt6n5"]
 [ext_resource type="PackedScene" uid="uid://b6myhh11yjx0q" path="res://src/components/inventory/inventory.tscn" id="4_wrxq6"]
+[ext_resource type="Script" uid="uid://bp54j1m8pxfqh" path="res://src/weapon/weapon_controller.gd" id="5_ketdh"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_led7y"]
 radius = 25.0
@@ -28,6 +29,10 @@ limit_right = 2000
 limit_bottom = 2000
 limit_smoothed = true
 
-[node name="Inventory" parent="." index="3" unique_id=1024496979 instance=ExtResource("4_wrxq6")]
+[node name="AimPivot" type="Node2D" parent="." index="3" unique_id=872630298]
+position = Vector2(27, -27)
 
-[node name="WeaponContainer" type="Node" parent="." index="4" unique_id=1947397650]
+[node name="Inventory" parent="." index="4" unique_id=1024496979 instance=ExtResource("4_wrxq6")]
+
+[node name="WeaponController" type="Node" parent="." index="5" unique_id=1947397650]
+script = ExtResource("5_ketdh")
