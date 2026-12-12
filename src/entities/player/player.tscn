@@ -37,3 +37,6 @@ position = Vector2(0, -19)
 
 [node name="WeaponController" type="Node" parent="." index="5" unique_id=1947397650]
 script = ExtResource("5_ketdh")
+
+[node name="AnimationPlayer" parent="." index="6" unique_id=60740191]
+autoplay = &"move"

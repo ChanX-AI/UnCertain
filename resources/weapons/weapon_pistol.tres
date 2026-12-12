@@ -7,7 +7,5 @@
 script = ExtResource("1_wauff")
 name = "Pistol"
 icon = ExtResource("1_tl0dt")
-accuracy = 80.0
-dist_range = 60.0
 weight = 30.0
 metadata/_custom_type_script = "uid://c4eiqnqw1flkg"

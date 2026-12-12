@@ -1,7 +1,7 @@
 class_name Bullet
 extends Area2D
 
-@export var speed: float = 150.0
+@export var speed: float = 300.0
 var max_distance: float
 var distance_travelled: float
 

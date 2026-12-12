@@ -9,10 +9,15 @@ extends Node2D
 
 @export var weapon_data: WeaponData
 
+var rof_factor: float = 10
+
 var _is_firing: bool = false
 var is_equipped: bool = false
 
 const BULLET = preload("uid://csl30gfdh6328")
+
+func _ready() -> void:
+	fire_timer.wait_time = (1 / weapon_data.rate_of_fire) * rof_factor
 
 func _process(_delta: float) -> void:
 	if not is_equipped or weapon_data.name == 'Fist': return
@@ -41,7 +46,8 @@ func _on_pickup_area_body_exited(body: Node2D) -> void:
 func shoot_bullet() -> void:
 	var bullet: Bullet = BULLET.instantiate()
 	aim_pivot.add_child(bullet)
-	bullet.init(aim_pivot.global_position, aim_pivot.global_rotation, weapon_data.dist_range)
+	var dev_angle = deg_to_rad(randf_range(-weapon_data.deviation, weapon_data.deviation))
+	bullet.init(aim_pivot.global_position, aim_pivot.global_rotation + dev_angle, weapon_data.dist_range)
 
 
 func _on_fire_timer_timeout() -> void:
