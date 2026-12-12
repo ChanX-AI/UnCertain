@@ -20,8 +20,8 @@ centered = false
 
 [node name="Map" type="Sprite2D" parent="Visuals" unique_id=1995597722]
 position = Vector2(475, 765)
+scale = Vector2(5, 5)
 texture = ExtResource("2_jte2u")
-centered = false
 
 [node name="Player" parent="." unique_id=1579212582 instance=ExtResource("3_jte2u")]
 position = Vector2(956, 1031)
