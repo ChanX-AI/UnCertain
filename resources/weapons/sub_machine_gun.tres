@@ -10,5 +10,6 @@ icon = ExtResource("1_43m1x")
 damage = 20.0
 deviation = 20.0
 rate_of_fire = 50.0
-weight = 70.0
+dist_range = 10.0
+weight = 20.0
 metadata/_custom_type_script = "uid://c4eiqnqw1flkg"

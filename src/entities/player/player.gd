@@ -3,7 +3,7 @@ extends CharacterBody2D
 
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 
-@export var move_speed := 300.0
+@export var move_speed := 350.0
 
 func _ready() -> void:
 	Globals.player = self
@@ -11,7 +11,8 @@ func _ready() -> void:
 
 func _physics_process(_delta: float) -> void:
 	var direction = Input.get_vector("move_left", "move_right", "move_up", "move_down")
-	velocity = direction * move_speed
+	var effective_speed = move_speed * (1 -  (Globals.current_weapon.weapon_data.weight / 100))
+	velocity = direction * effective_speed
 	
 	move_and_slide()
 	animate(direction)

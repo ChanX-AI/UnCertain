@@ -15,12 +15,13 @@ const WORLD_HEIGHT: float = 2048.0
 
 @onready var player: Player
 
-var current_weapon: Weapon
 var weapons_list = {
 	"Fist": preload("uid://b7ljojhq6scxg"),
 	"Pistol": preload("uid://ccwev5ey8gqt0"),
 	"SMG": preload("uid://c0crjjjwys1a8")
 }
+
+var current_weapon: Weapon
 
 
 func emit_show_weapon_icon(weapon: Weapon) -> void:
