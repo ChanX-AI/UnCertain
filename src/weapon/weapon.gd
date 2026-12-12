@@ -6,6 +6,7 @@ extends Node2D
 @onready var sprite_2d: Sprite2D = $Sprite2D
 @onready var fire_timer: Timer = $FireTimer
 @onready var aim_pivot: Marker2D = $AimPivot
+@onready var fire_sound: AudioStreamPlayer2D = $FireSound
 
 @export var weapon_data: WeaponData
 
@@ -48,6 +49,7 @@ func shoot_bullet() -> void:
 	aim_pivot.add_child(bullet)
 	var dev_angle = deg_to_rad(randf_range(-weapon_data.deviation, weapon_data.deviation))
 	bullet.init(aim_pivot.global_position, aim_pivot.global_rotation + dev_angle, weapon_data.dist_range)
+	fire_sound.play()
 
 
 func _on_fire_timer_timeout() -> void:

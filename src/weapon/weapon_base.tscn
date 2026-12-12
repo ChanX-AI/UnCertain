@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://2d4va7qcd14f"]
 
 [ext_resource type="Script" uid="uid://cglv8jwo3stbd" path="res://src/weapon/weapon.gd" id="1_t3ip1"]
+[ext_resource type="AudioStream" uid="uid://g72hyxdnaath" path="res://assets/audio/ShotgunFire.wav" id="2_t3ip1"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_bmhl7"]
 radius = 60.0
@@ -20,6 +21,9 @@ shape = SubResource("CircleShape2D_bmhl7")
 [node name="AimPivot" type="Marker2D" parent="." unique_id=437517912]
 
 [node name="FireTimer" type="Timer" parent="." unique_id=1019763783]
+
+[node name="FireSound" type="AudioStreamPlayer2D" parent="." unique_id=1923019876]
+stream = ExtResource("2_t3ip1")
 
 [connection signal="body_entered" from="PickupArea" to="." method="_on_pickup_area_body_entered"]
 [connection signal="body_exited" from="PickupArea" to="." method="_on_pickup_area_body_exited"]
