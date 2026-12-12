@@ -1,3 +1,4 @@
+TileMapLayer
 AnimationPlayer
 Marker2D
 Timer
@@ -12,4 +13,3 @@ Node
 TextureButton
 Control
 TextureRect
-HBoxContainer
