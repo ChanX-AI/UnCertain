@@ -4,7 +4,7 @@ extends Panel
 
 @export var next_scene_path: String = "res://src/ui/main_screen/main_screen.tscn"
 
-var progress: Array[float] = []
+var progress: Array[float] = [0.0]
 
 func _ready() -> void:
 	ResourceLoader.load_threaded_request(next_scene_path)

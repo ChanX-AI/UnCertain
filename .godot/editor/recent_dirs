@@ -1,6 +1,7 @@
 C:/Users/DELL/Documents/Godot/Brotato/export/
-res://src/ui/load_screen/
+res://assets/sprites/
 res://assets/sprites/Players/
+res://src/ui/load_screen/
 res://shaders/
 res://src/bullet/
 res://src/weapon/
