@@ -9,6 +9,10 @@ signal weapon_switch_pressed
 signal current_weapon_indicator_changed
 signal weapon_dropped(weapon: Weapon)
 
+const MAX_WORLD_DISTANCE: float = 2096.0
+const WORLD_WIDTH: float = 2048.0
+const WORLD_HEIGHT: float = 2048.0
+
 @onready var player: Player
 
 var current_weapon: Weapon

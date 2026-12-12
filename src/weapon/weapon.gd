@@ -5,10 +5,29 @@ extends Node2D
 @onready var collision_shape_2d: CollisionShape2D = $PickupArea/CollisionShape2D
 @onready var sprite_2d: Sprite2D = $Sprite2D
 @onready var fire_timer: Timer = $FireTimer
+@onready var aim_pivot: Marker2D = $AimPivot
 
 @export var weapon_data: WeaponData
 
+var _is_firing: bool = false
+var is_equipped: bool = false
+
 const BULLET = preload("uid://csl30gfdh6328")
+
+func _process(_delta: float) -> void:
+	if not is_equipped or weapon_data.name == 'Fist': return
+	
+	var fire_dir = Input.get_vector("fire_left", "fire_right", "fire_up", "fire_down")
+	
+	if fire_dir == Vector2.ZERO:
+		_is_firing = false
+		fire_timer.stop()
+		return
+		
+	if not _is_firing:
+		_is_firing = true
+		shoot_bullet()
+		fire_timer.start()
 
 func _on_pickup_area_body_entered(body: Node2D) -> void:
 	if body is Player:
@@ -18,14 +37,13 @@ func _on_pickup_area_body_entered(body: Node2D) -> void:
 func _on_pickup_area_body_exited(body: Node2D) -> void:
 	if body is Player:
 		Globals.emit_remove_weapon_icon(self)
-		
-#func enable() -> void:
-	#set_deferred("monitoring", true)
-	#collision_shape_2d.set_deferred("disabled", false)
-	## global_position = Globals.player.global_position
-	#show()
-		#
-#func disable() -> void:
-	#set_deferred("monitoring", false)
-	#collision_shape_2d.set_deferred("disabled", true)
-	#hide()
+
+func shoot_bullet() -> void:
+	var bullet: Bullet = BULLET.instantiate()
+	aim_pivot.add_child(bullet)
+	bullet.init(aim_pivot.global_position, aim_pivot.global_rotation, weapon_data.dist_range)
+
+
+func _on_fire_timer_timeout() -> void:
+	if _is_firing:
+		shoot_bullet()

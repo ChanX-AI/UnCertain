@@ -17,7 +17,10 @@ scale = Vector2(0.35, 0.35)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PickupArea" unique_id=585374201]
 shape = SubResource("CircleShape2D_bmhl7")
 
+[node name="AimPivot" type="Marker2D" parent="." unique_id=437517912]
+
 [node name="FireTimer" type="Timer" parent="." unique_id=1019763783]
 
 [connection signal="body_entered" from="PickupArea" to="." method="_on_pickup_area_body_entered"]
 [connection signal="body_exited" from="PickupArea" to="." method="_on_pickup_area_body_exited"]
+[connection signal="timeout" from="FireTimer" to="." method="_on_fire_timer_timeout"]

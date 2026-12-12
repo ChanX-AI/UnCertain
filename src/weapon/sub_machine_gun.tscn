@@ -10,3 +10,6 @@ weapon_data = ExtResource("2_alq5n")
 [node name="Sprite2D" parent="." index="0" unique_id=1645891898]
 scale = Vector2(0.45, 0.45)
 texture = ExtResource("3_28uus")
+
+[node name="AimPivot" parent="." index="2" unique_id=437517912]
+position = Vector2(27, -7)

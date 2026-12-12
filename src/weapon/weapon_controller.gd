@@ -28,6 +28,7 @@ func  _physics_process(_delta: float) -> void:
 	equipped_weapon.z_index = 3
 	equipped_weapon.set_deferred("monitoring", false)
 	equipped_weapon.collision_shape_2d.set_deferred("disabled", true)
+	equipped_weapon.is_equipped = true
 	
 func rotate_weapon() -> void:
 	var fire_dir = Input.get_vector("fire_left", "fire_right", "fire_up", "fire_down")

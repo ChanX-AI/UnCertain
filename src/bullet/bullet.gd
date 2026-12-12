@@ -1,18 +1,22 @@
 class_name Bullet
 extends Area2D
 
-@export var accelaration: float = 50.0
+@export var speed: float = 150.0
+var max_distance: float
+var distance_travelled: float
 
-var _velocity: Vector2
-var _init_position: Vector2
-
-func initialize(pos: Vector2, velocity: Vector2) -> void:
-	_init_position = pos
-	_velocity = velocity
+func init(init_position: Vector2, init_rotation: float, dist_range: float) -> void:
+	global_position = init_position
+	global_rotation = init_rotation
+	max_distance = Globals.MAX_WORLD_DISTANCE * (dist_range) / 100;
+func _ready() -> void:
+	pass
 
 func _physics_process(delta: float) -> void:
-	_velocity += Vector2.ONE * accelaration * delta
-	global_position += _velocity * delta
+	global_position += Vector2.RIGHT.rotated(global_rotation) * speed * delta
 	
-	if global_position.x >= 700:
+	distance_travelled += delta
+	
+	if distance_travelled >= max_distance:
 		queue_free()
+	

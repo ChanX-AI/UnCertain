@@ -9,5 +9,6 @@ name = "SMG"
 icon = ExtResource("1_43m1x")
 damage = 20.0
 rate_of_fire = 40.0
+dist_range = 30.0
 weight = 70.0
 metadata/_custom_type_script = "uid://c4eiqnqw1flkg"

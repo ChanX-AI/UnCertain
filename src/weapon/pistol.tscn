@@ -12,5 +12,5 @@ weapon_data = ExtResource("3_f7b3d")
 [node name="Sprite2D" parent="." index="0" unique_id=1645891898]
 texture = ExtResource("2_fa1m7")
 
-[node name="AimPivot" type="Marker2D" parent="." index="3" unique_id=821547133]
+[node name="AimPivot" parent="." index="2" unique_id=437517912]
 position = Vector2(25, -10)
