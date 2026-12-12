@@ -1,11 +1,16 @@
 [gd_scene format=3 uid="uid://ccwev5ey8gqt0"]
 
 [ext_resource type="PackedScene" uid="uid://2d4va7qcd14f" path="res://src/weapon/weapon_base.tscn" id="1_1vjgh"]
-[ext_resource type="Resource" uid="uid://cq14ufmv0ser1" path="res://resources/weapons/weapon_pistol.tres" id="2_f7b3d"]
+[ext_resource type="Script" uid="uid://dvbn0hgkbp2k1" path="res://src/weapon/pistol.gd" id="2_f7b3d"]
 [ext_resource type="Texture2D" uid="uid://bbsd0o1wllf0p" path="res://assets/sprites/Weapons/Range/WeaponPistol.png" id="2_fa1m7"]
+[ext_resource type="Resource" uid="uid://cq14ufmv0ser1" path="res://resources/weapons/weapon_pistol.tres" id="3_f7b3d"]
 
 [node name="Pistol" unique_id=486378128 instance=ExtResource("1_1vjgh")]
-weapon_data = ExtResource("2_f7b3d")
+script = ExtResource("2_f7b3d")
+weapon_data = ExtResource("3_f7b3d")
 
 [node name="Sprite2D" parent="." index="0" unique_id=1645891898]
 texture = ExtResource("2_fa1m7")
+
+[node name="AimPivot" type="Marker2D" parent="." index="3" unique_id=821547133]
+position = Vector2(25, -10)

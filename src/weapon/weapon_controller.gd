@@ -3,26 +3,23 @@ extends Node
 var _current_equipped_weapon: Weapon
 var _previous_equipped_weapon: Weapon
 
-var _aim_x
-
 @onready var weapon_container: Node2D = $"../WeaponContainer"
 
 func _ready() -> void:
 	_current_equipped_weapon = Globals.current_weapon
 	_previous_equipped_weapon = Globals.current_weapon
-	
-	_aim_x = weapon_container.position.x
 
-func  _process(_delta: float) -> void:
+func  _physics_process(_delta: float) -> void:
 	_current_equipped_weapon = Globals.current_weapon
 	rotate_weapon()
+	
 	if (_current_equipped_weapon == _previous_equipped_weapon or
 		_current_equipped_weapon == null): return
 		
 	for child in weapon_container.get_children():
 		child.queue_free()
 		
-		_previous_equipped_weapon = _current_equipped_weapon
+	_previous_equipped_weapon = _current_equipped_weapon
 		
 	if _current_equipped_weapon.weapon_data.name == "Fist": return
 	
@@ -42,5 +39,8 @@ func rotate_weapon() -> void:
 		weapon_container.scale.y = 1
 	elif (90 < angle_deg and angle_deg <= 180) or (-180 < angle_deg and angle_deg <= -90):
 		weapon_container.scale.y = -1
+		
+	
+	
 		
 		

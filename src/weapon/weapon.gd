@@ -4,8 +4,11 @@ extends Node2D
 @onready var pickup_area: Area2D = $PickupArea
 @onready var collision_shape_2d: CollisionShape2D = $PickupArea/CollisionShape2D
 @onready var sprite_2d: Sprite2D = $Sprite2D
+@onready var fire_timer: Timer = $FireTimer
 
 @export var weapon_data: WeaponData
+
+const BULLET = preload("uid://csl30gfdh6328")
 
 func _on_pickup_area_body_entered(body: Node2D) -> void:
 	if body is Player:
