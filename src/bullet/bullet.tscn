@@ -18,3 +18,5 @@ texture = ExtResource("1_s7lrt")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1532230437]
 shape = SubResource("CapsuleShape2D_s7wsd")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

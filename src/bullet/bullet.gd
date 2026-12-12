@@ -20,3 +20,8 @@ func _physics_process(delta: float) -> void:
 	if distance_travelled >= max_distance:
 		queue_free()
 	
+
+
+func _on_body_entered(body: Node2D) -> void:
+	if body is TileMapLayer:
+		queue_free()

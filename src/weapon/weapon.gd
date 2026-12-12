@@ -19,6 +19,9 @@ const BULLET = preload("uid://csl30gfdh6328")
 
 func _ready() -> void:
 	fire_timer.wait_time = (1 / weapon_data.rate_of_fire) * rof_factor
+	var tween: Tween = create_tween()
+	tween.tween_property(self, "rotation_degrees", -90.0, 0.05)
+	tween.tween_property(self, "rotation_degrees", 0, 0.2)
 
 func _process(_delta: float) -> void:
 	if not is_equipped or weapon_data.name == 'Fist': return

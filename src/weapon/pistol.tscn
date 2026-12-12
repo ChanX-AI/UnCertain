@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://dvbn0hgkbp2k1" path="res://src/weapon/pistol.gd" id="2_f7b3d"]
 [ext_resource type="Texture2D" uid="uid://bbsd0o1wllf0p" path="res://assets/sprites/Weapons/Range/WeaponPistol.png" id="2_fa1m7"]
 [ext_resource type="Resource" uid="uid://cq14ufmv0ser1" path="res://resources/weapons/weapon_pistol.tres" id="3_f7b3d"]
+[ext_resource type="AudioStream" uid="uid://xnc1gt52w3ju" path="res://assets/audio/pistol.mp3" id="5_333iu"]
 
 [node name="Pistol" unique_id=486378128 instance=ExtResource("1_1vjgh")]
 script = ExtResource("2_f7b3d")
@@ -14,3 +15,6 @@ texture = ExtResource("2_fa1m7")
 
 [node name="AimPivot" parent="." index="2" unique_id=437517912]
 position = Vector2(25, -10)
+
+[node name="FireSound" parent="." index="4" unique_id=1923019876]
+stream = ExtResource("5_333iu")

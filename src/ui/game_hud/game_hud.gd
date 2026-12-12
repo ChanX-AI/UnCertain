@@ -6,6 +6,8 @@ const WEAPON_PICK_BUTON = preload("uid://bfta4xejqppj1")
 @onready var weapon_panel: PanelContainer = $WeaponPanel
 @onready var h_box_container: HBoxContainer = $WeaponPanel/ScrollContainer/HBoxContainer
 @onready var current_weapon_texture: TextureRect = $WeaponIndicator/PanelContainer/TextureRect
+@onready var item_pickup_sound: AudioStreamPlayer2D = $ItemPickupSound
+@onready var weapon_switch_sound: AudioStreamPlayer2D = $WeaponSwitchSound
 
 var weapon_buttons: Dictionary = {}
 
@@ -36,12 +38,14 @@ func weapon_icon_pressed(btn: WeaponPickButton) -> void:
 		if btn == weapon_buttons[weapon]:
 			remove_weapon_icon(weapon)
 			Globals.emit_add_to_inventory(weapon)
+			item_pickup_sound.play()
 	
 
 func _on_texture_button_pressed() -> void: # weapon switch pressed
 	Globals.emit_weapon_switch_pressed()
 	if Globals.current_weapon:
 		change_current_weapon_texture()
+	weapon_switch_sound.play()
 		
 func change_current_weapon_texture() -> void:
 	current_weapon_texture.texture = Globals.current_weapon.weapon_data.icon
