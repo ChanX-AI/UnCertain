@@ -27,6 +27,20 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_snvk5")
 
+[node name="TextureRect" type="TextureRect" parent="." unique_id=56370230]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -189.0
+offset_top = -1036.0
+offset_right = 189.0
+offset_bottom = 1036.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_rw1l6")
+stretch_mode = 5
+
 [node name="Label" type="Label" parent="." unique_id=1113592520]
 layout_mode = 1
 anchors_preset = 8
@@ -73,15 +87,5 @@ text = "Enter"
 label_settings = SubResource("LabelSettings_s7rlf")
 horizontal_alignment = 1
 vertical_alignment = 1
-
-[node name="TextureRect" type="TextureRect" parent="." unique_id=56370230]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-texture = ExtResource("2_rw1l6")
-stretch_mode = 5
 
 [connection signal="pressed" from="PanelContainer/Button" to="." method="_on_button_pressed"]
