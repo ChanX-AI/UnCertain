@@ -202,17 +202,17 @@ tile_map_data = PackedByteArray("AADr/xcAAAAAAAQAAADs/xcAAAAAAAQAAADt/xcAAAAAAAQ
 tile_set = SubResource("TileSet_s7wsd")
 
 [node name="Player" parent="." unique_id=1579212582 instance=ExtResource("3_jte2u")]
-position = Vector2(956, 1031)
+position = Vector2(773, 1098)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2049067725]
 
 [node name="GameHUD" parent="CanvasLayer" unique_id=1120253077 instance=ExtResource("4_bsf3i")]
 
 [node name="Pistol" parent="." unique_id=486378128 instance=ExtResource("5_43c6p")]
-position = Vector2(-200, 1485)
+position = Vector2(763, 936)
 
 [node name="Pistol2" parent="." unique_id=1184663217 instance=ExtResource("5_43c6p")]
-position = Vector2(461, 485)
+position = Vector2(548, 925)
 
 [node name="SubMachineGun" parent="." unique_id=1369871061 instance=ExtResource("7_5kmgb")]
-position = Vector2(415, 1160)
+position = Vector2(593, 1112)

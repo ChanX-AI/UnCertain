@@ -7,7 +7,9 @@ signal weapon_icon_pressed(btn: WeaponPickButton)
 signal add_to_inventory(item: Node2D)
 signal weapon_switch_pressed
 signal current_weapon_indicator_changed
-signal weapon_dropped(weapon: Weapon)
+signal weapon_dropped(weapon: Weapon, ammo: int)
+signal shoot_pressed
+signal ammo_changed(ammo: int)
 
 const MAX_WORLD_DISTANCE: float = 2096.0
 const WORLD_WIDTH: float = 2048.0
@@ -22,7 +24,6 @@ var weapons_list = {
 }
 
 var current_weapon: Weapon
-
 
 func emit_show_weapon_icon(weapon: Weapon) -> void:
 	show_weapon_icon.emit(weapon)
@@ -42,8 +43,13 @@ func emit_weapon_switch_pressed() -> void:
 func emit_current_weapon_indicator_changed() -> void:
 	current_weapon_indicator_changed.emit()
 	
-func emit_weapon_dropped(weapon: Weapon):
-	weapon_dropped.emit(weapon)
+func emit_weapon_dropped(weapon: Weapon, available_ammo: int = 0):
+	weapon_dropped.emit(weapon, available_ammo)
 	
+func emit_shoot_pressed() -> void:
+	shoot_pressed.emit()
+	
+func emit_ammo_changed(ammo: int) -> void:
+	ammo_changed.emit(ammo)
 	
 	

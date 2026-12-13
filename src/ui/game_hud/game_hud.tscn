@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://cyh23wqn8vcac" path="res://assets/sprites/Weapons/Icons/weapon_punch_icon.png" id="2_nijwv"]
 [ext_resource type="Shader" uid="uid://ekolvjq05gg3" path="res://shaders/gray_scale.gdshader" id="3_f5aph"]
 [ext_resource type="Texture2D" uid="uid://5qsdr8kgiqe3" path="res://assets/sprites/Weapons/Icons/weapon_smg_icon.png" id="3_ni32b"]
+[ext_resource type="FontFile" uid="uid://kfh6ooeul77g" path="res://assets/font/Bake Soda.otf" id="4_cti0d"]
 [ext_resource type="AudioStream" uid="uid://claaiarbxigv7" path="res://assets/audio/pickup.mp3" id="5_ox4us"]
 [ext_resource type="AudioStream" uid="uid://b81lp4rf3eojh" path="res://assets/audio/weapon-switch.mp3" id="6_ehw7q"]
 
@@ -36,6 +37,10 @@ corner_radius_top_left = 30
 corner_radius_top_right = 30
 corner_radius_bottom_right = 30
 corner_radius_bottom_left = 30
+
+[sub_resource type="LabelSettings" id="LabelSettings_s7rlf"]
+font = ExtResource("4_cti0d")
+font_size = 32
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s7rlf"]
 bg_color = Color(0.6, 0.6, 0.6, 0.14901961)
@@ -150,6 +155,19 @@ layout_mode = 2
 texture = ExtResource("2_nijwv")
 expand_mode = 1
 stretch_mode = 5
+
+[node name="MarginContainer" type="MarginContainer" parent="WeaponIndicator/PanelContainer" unique_id=1203091851]
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="AvailableAmmoLabel" type="Label" parent="WeaponIndicator/PanelContainer/MarginContainer" unique_id=37287159]
+layout_mode = 2
+text = "30"
+label_settings = SubResource("LabelSettings_s7rlf")
 
 [node name="WeaponSwitchButton" type="PanelContainer" parent="." unique_id=450153649]
 custom_minimum_size = Vector2(100, 100)

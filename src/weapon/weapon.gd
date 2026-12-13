@@ -10,6 +10,8 @@ extends Node2D
 
 @export var weapon_data: WeaponData
 
+var current_ammo: int = 0
+
 var rof_factor: float = 10
 
 var _is_firing: bool = false
@@ -22,9 +24,16 @@ func _ready() -> void:
 	var tween: Tween = create_tween()
 	tween.tween_property(self, "rotation_degrees", -90.0, 0.05)
 	tween.tween_property(self, "rotation_degrees", 0, 0.2)
+	current_ammo = weapon_data.max_ammo
+	Globals.ammo_changed.connect(_on_ammo_changed)
 
 func _process(_delta: float) -> void:
 	if not is_equipped or weapon_data.name == 'Fist': return
+	
+	if current_ammo <= 0:
+		fire_timer.stop()
+		_is_firing = false
+		return
 	
 	var fire_dir = Input.get_vector("fire_left", "fire_right", "fire_up", "fire_down")
 	
@@ -36,6 +45,7 @@ func _process(_delta: float) -> void:
 	if not _is_firing:
 		_is_firing = true
 		shoot_bullet()
+		Globals.emit_shoot_pressed()
 		fire_timer.start()
 
 func _on_pickup_area_body_entered(body: Node2D) -> void:
@@ -53,8 +63,15 @@ func shoot_bullet() -> void:
 	var dev_angle = deg_to_rad(randf_range(-weapon_data.deviation, weapon_data.deviation))
 	bullet.init(aim_pivot.global_position, aim_pivot.global_rotation + dev_angle, weapon_data.dist_range)
 	fire_sound.play()
-
+	# current_ammo -= 1
+	# print(current_ammo)
 
 func _on_fire_timer_timeout() -> void:
 	if _is_firing:
 		shoot_bullet()
+		Globals.emit_shoot_pressed()
+		
+func _on_ammo_changed(ammo: int) -> void:
+	if is_equipped and current_ammo > 0: 
+		current_ammo = ammo
+		Globals.current_weapon.current_ammo = ammo

@@ -11,3 +11,4 @@ enum WeaponType { SHORT, LONG }
 @export_range(0, 100, 5) var rate_of_fire: float = 20
 @export_range(0, 100, 10) var dist_range: float = 50
 @export_range(0, 100, 10) var weight: float = 50
+@export var max_ammo: int = 0

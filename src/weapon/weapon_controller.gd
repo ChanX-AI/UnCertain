@@ -4,6 +4,7 @@ var _current_equipped_weapon: Weapon
 var _previous_equipped_weapon: Weapon
 
 @onready var weapon_container: Node2D = $"../WeaponContainer"
+@onready var inventory: Inventory = $"../Inventory"
 
 func _ready() -> void:
 	_current_equipped_weapon = Globals.current_weapon
@@ -29,6 +30,8 @@ func  _physics_process(_delta: float) -> void:
 	equipped_weapon.set_deferred("monitoring", false)
 	equipped_weapon.collision_shape_2d.set_deferred("disabled", true)
 	equipped_weapon.is_equipped = true
+	
+	equipped_weapon.current_ammo = inventory.inventory["weapon"][inventory.weapon_pointer]["available_ammo"]
 	
 func rotate_weapon() -> void:
 	var fire_dir = Input.get_vector("fire_left", "fire_right", "fire_up", "fire_down")

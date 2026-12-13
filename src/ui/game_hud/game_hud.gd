@@ -8,6 +8,7 @@ const WEAPON_PICK_BUTON = preload("uid://bfta4xejqppj1")
 @onready var current_weapon_texture: TextureRect = $WeaponIndicator/PanelContainer/TextureRect
 @onready var item_pickup_sound: AudioStreamPlayer2D = $ItemPickupSound
 @onready var weapon_switch_sound: AudioStreamPlayer2D = $WeaponSwitchSound
+@onready var available_ammo_label: Label = $WeaponIndicator/PanelContainer/MarginContainer/AvailableAmmoLabel
 
 var weapon_buttons: Dictionary = {}
 
@@ -17,6 +18,7 @@ func _ready() -> void:
 	Globals.remove_weapon_icon.connect(remove_weapon_icon)
 	Globals.weapon_icon_pressed.connect(weapon_icon_pressed)
 	Globals.current_weapon_indicator_changed.connect(change_current_weapon_texture)
+	Globals.ammo_changed.connect(_on_ammo_changed)
 			
 func show_weapon_icon(weapon: Weapon) -> void:
 	var weapon_btn := WEAPON_PICK_BUTON.instantiate()
@@ -49,3 +51,6 @@ func _on_texture_button_pressed() -> void: # weapon switch pressed
 		
 func change_current_weapon_texture() -> void:
 	current_weapon_texture.texture = Globals.current_weapon.weapon_data.icon
+	
+func _on_ammo_changed(ammo: int) -> void:
+	available_ammo_label.text = str(ammo)

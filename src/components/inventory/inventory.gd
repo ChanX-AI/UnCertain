@@ -1,34 +1,56 @@
 class_name Inventory
 extends Node
 
-var weapon_container: Array[Weapon] = []
+static var inventory: Dictionary = {}
+static var weapon_pointer: int = 0
+
 const MAX_WEAPONS_SIZE := 3
-var weapon_pointer: int = 0
 
 func _ready() -> void:
-	weapon_container = [Globals.weapons_list["Fist"].instantiate()]
 	Globals.add_to_inventory.connect(add_item)
 	Globals.weapon_switch_pressed.connect(switch_weapon)
+	Globals.shoot_pressed.connect(_on_shoot_pressed)
+	inventory = {
+		"weapon": [
+			{"item": Globals.weapons_list["Fist"].instantiate(), "available_ammo": 0}
+		]
+	}
+	Globals.current_weapon = inventory["weapon"][0]["item"]
 
 func add_item(item: Node2D) -> void:
 	if item is Weapon:
-		if weapon_container.size() != MAX_WEAPONS_SIZE:
-			weapon_container.append(Globals.weapons_list[item.weapon_data.name].instantiate())
+		if inventory["weapon"].size() != MAX_WEAPONS_SIZE:
+			inventory["weapon"].append(get_weapon_item(item))
 		else:
-			var dropped_weapon = weapon_container[weapon_pointer]
+			var dropped_weapon = inventory["weapon"][weapon_pointer]["item"]
+			var dropped_current_ammo
 			if weapon_pointer == 0:
-				dropped_weapon = weapon_container[-1]
-				weapon_container[-1] = Globals.weapons_list[item.weapon_data.name].instantiate()
+				dropped_weapon = inventory["weapon"][-1]["item"]
+				inventory["weapon"][-1] = get_weapon_item(item)
+				dropped_current_ammo = inventory["weapon"][-1]["available_ammo"]
 			else:
-				weapon_container[weapon_pointer] = Globals.weapons_list[item.weapon_data.name].instantiate()
-				Globals.current_weapon = weapon_container[weapon_pointer]
+				dropped_current_ammo = inventory["weapon"][weapon_pointer]["available_ammo"]
+				inventory["weapon"][weapon_pointer] = get_weapon_item(item)
+				Globals.current_weapon = inventory["weapon"][weapon_pointer]["item"]
 				Globals.emit_current_weapon_indicator_changed()
-			Globals.emit_weapon_dropped(dropped_weapon)
+			Globals.emit_weapon_dropped(dropped_weapon, dropped_current_ammo)
+			Globals.emit_ammo_changed(inventory["weapon"][weapon_pointer]["available_ammo"])
 		item.queue_free()
 		
 func switch_weapon() -> void:
-	weapon_pointer = (weapon_pointer + 1) % weapon_container.size()
-	Globals.current_weapon = weapon_container[weapon_pointer]
+	weapon_pointer = (weapon_pointer + 1) % inventory["weapon"].size()
+	Globals.current_weapon = inventory["weapon"][weapon_pointer]["item"]
+	Globals.emit_ammo_changed(inventory["weapon"][weapon_pointer]["available_ammo"])
+	
+func get_weapon_item(item: Weapon) -> Dictionary:
+	return {
+		"item": Globals.weapons_list[item.weapon_data.name].instantiate(),
+		"available_ammo": item.current_ammo
+	}
+	
+func _on_shoot_pressed() -> void:
+	inventory["weapon"][weapon_pointer]["available_ammo"] -= 1
+	Globals.emit_ammo_changed(inventory["weapon"][weapon_pointer]["available_ammo"])
 		
 	
 	
