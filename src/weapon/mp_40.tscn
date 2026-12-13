@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://bwr32mnk4w2uu"]
+
+[ext_resource type="PackedScene" uid="uid://2d4va7qcd14f" path="res://src/weapon/weapon_base.tscn" id="1_86pbr"]
+[ext_resource type="Texture2D" uid="uid://djaj5jwq3a0dl" path="res://assets/sprites/Generated/MP40.png" id="2_t0f7g"]
+[ext_resource type="Script" uid="uid://c4eiqnqw1flkg" path="res://resources/weapons/weapon_data.gd" id="3_b315n"]
+[ext_resource type="AudioStream" uid="uid://c1bqqtw4ph6io" path="res://assets/audio/mp40.mp3" id="4_t0f7g"]
+
+[sub_resource type="Resource" id="Resource_6fprp"]
+script = ExtResource("3_b315n")
+name = "MP40"
+icon = ExtResource("2_t0f7g")
+damage = 20.0
+deviation = 2.165
+rate_of_fire = 70.0
+dist_range = 30.0
+weight = 20.0
+max_ammo = 38
+metadata/_custom_type_script = "uid://c4eiqnqw1flkg"
+
+[node name="MP40" unique_id=486378128 instance=ExtResource("1_86pbr")]
+weapon_data = SubResource("Resource_6fprp")
+
+[node name="Sprite2D" parent="." index="0" unique_id=1645891898]
+scale = Vector2(0.035, 0.035)
+texture = ExtResource("2_t0f7g")
+
+[node name="AimPivot" parent="." index="2" unique_id=437517912]
+position = Vector2(46, -6)
+
+[node name="FireSound" parent="." index="4" unique_id=1923019876]
+stream = ExtResource("4_t0f7g")

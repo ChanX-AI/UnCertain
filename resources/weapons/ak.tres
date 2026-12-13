@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://tuyr5gsspf24"]
+
+[ext_resource type="Texture2D" uid="uid://yv74rwrcincl" path="res://assets/sprites/Generated/AK-red.png" id="1_5g8eh"]
+[ext_resource type="Script" uid="uid://c4eiqnqw1flkg" path="res://resources/weapons/weapon_data.gd" id="1_nk6f2"]
+
+[resource]
+script = ExtResource("1_nk6f2")
+name = "AK"
+type = 1
+icon = ExtResource("1_5g8eh")
+damage = 40.0
+deviation = 2.028
+rate_of_fire = 35.0
+dist_range = 30.0
+weight = 30.0
+max_ammo = 50
+reload_time = 1.5
+metadata/_custom_type_script = "uid://c4eiqnqw1flkg"

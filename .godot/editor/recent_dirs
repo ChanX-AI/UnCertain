@@ -1,12 +1,12 @@
 C:/Users/DELL/Documents/Godot/Brotato/export/
+res://src/weapon/
+res://resources/weapons/
 res://assets/sprites/
 res://assets/sprites/Players/
 res://src/ui/load_screen/
 res://shaders/
 res://src/bullet/
-res://src/weapon/
 res://src/ui/main_screen/
-res://resources/weapons/
 res://src/components/inventory/
 res://src/ui/weapon_pick_buton/
 res://autoloads/

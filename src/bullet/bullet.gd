@@ -2,13 +2,16 @@ class_name Bullet
 extends Area2D
 
 @export var speed: float = 700.0
+
+const DISTANCE_LIMIT: float = 50
+
 var max_distance: float
 var distance_travelled: float
 
 func init(init_position: Vector2, init_rotation: float, dist_range: float) -> void:
 	global_position = init_position
 	global_rotation = init_rotation
-	max_distance = Globals.MAX_WORLD_DISTANCE * (dist_range) / 100;
+	max_distance = DISTANCE_LIMIT * (dist_range) / 100;
 func _ready() -> void:
 	pass
 

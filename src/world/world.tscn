@@ -7,6 +7,8 @@
 [ext_resource type="PackedScene" uid="uid://dv2ebgqk2qo7l" path="res://src/ui/game_hud/game_hud.tscn" id="4_bsf3i"]
 [ext_resource type="PackedScene" uid="uid://ccwev5ey8gqt0" path="res://src/weapon/pistol.tscn" id="5_43c6p"]
 [ext_resource type="PackedScene" uid="uid://c0crjjjwys1a8" path="res://src/weapon/sub_machine_gun.tscn" id="7_5kmgb"]
+[ext_resource type="PackedScene" uid="uid://ceha2kvqx56rh" path="res://src/weapon/rifle_ak.tscn" id="8_wg6dd"]
+[ext_resource type="PackedScene" uid="uid://bwr32mnk4w2uu" path="res://src/weapon/mp_40.tscn" id="9_hg6dy"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wg6dd"]
 texture = ExtResource("3_5kmgb")
@@ -216,3 +218,9 @@ position = Vector2(548, 925)
 
 [node name="SubMachineGun" parent="." unique_id=1369871061 instance=ExtResource("7_5kmgb")]
 position = Vector2(593, 1112)
+
+[node name="RifleAK" parent="." unique_id=1542047817 instance=ExtResource("8_wg6dd")]
+position = Vector2(700, 760)
+
+[node name="MP40" parent="." unique_id=1749803304 instance=ExtResource("9_hg6dy")]
+position = Vector2(455, 777)

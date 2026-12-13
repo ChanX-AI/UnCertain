@@ -21,7 +21,9 @@ const WORLD_HEIGHT: float = 2048.0
 var weapons_list = {
 	"Fist": preload("uid://b7ljojhq6scxg"),
 	"Pistol": preload("uid://ccwev5ey8gqt0"),
-	"SMG": preload("uid://c0crjjjwys1a8")
+	"SMG": preload("uid://c0crjjjwys1a8"),
+	"AK": preload("uid://ceha2kvqx56rh"),
+	"MP40": preload("uid://bwr32mnk4w2uu")
 }
 
 var current_weapon: Weapon
