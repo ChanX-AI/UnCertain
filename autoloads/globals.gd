@@ -10,6 +10,7 @@ signal current_weapon_indicator_changed
 signal weapon_dropped(weapon: Weapon, ammo: int)
 signal shoot_pressed
 signal ammo_changed(ammo: int)
+signal reload_finshed(ammo: int)
 
 const MAX_WORLD_DISTANCE: float = 2096.0
 const WORLD_WIDTH: float = 2048.0
@@ -52,4 +53,6 @@ func emit_shoot_pressed() -> void:
 func emit_ammo_changed(ammo: int) -> void:
 	ammo_changed.emit(ammo)
 	
+func emit_reload_finshed(ammo: int) -> void:
+	reload_finshed.emit(ammo)
 	

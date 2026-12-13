@@ -42,6 +42,10 @@ corner_radius_bottom_left = 30
 font = ExtResource("4_cti0d")
 font_size = 32
 
+[sub_resource type="LabelSettings" id="LabelSettings_cti0d"]
+font = ExtResource("4_cti0d")
+font_size = 58
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s7rlf"]
 bg_color = Color(0.6, 0.6, 0.6, 0.14901961)
 border_width_left = 5
@@ -166,8 +170,14 @@ theme_override_constants/margin_bottom = 5
 
 [node name="AvailableAmmoLabel" type="Label" parent="WeaponIndicator/PanelContainer/MarginContainer" unique_id=37287159]
 layout_mode = 2
-text = "30"
+text = "00"
 label_settings = SubResource("LabelSettings_s7rlf")
+
+[node name="ReserveAmmoLabel" type="Label" parent="WeaponIndicator/PanelContainer/MarginContainer" unique_id=377048839]
+layout_mode = 2
+size_flags_horizontal = 8
+text = "∞"
+label_settings = SubResource("LabelSettings_cti0d")
 
 [node name="WeaponSwitchButton" type="PanelContainer" parent="." unique_id=450153649]
 custom_minimum_size = Vector2(100, 100)

@@ -16,6 +16,7 @@ func _ready() -> void:
 		]
 	}
 	Globals.current_weapon = inventory["weapon"][0]["item"]
+	Globals.reload_finshed.connect(_on_reload_finshed)
 
 func add_item(item: Node2D) -> void:
 	if item is Weapon:
@@ -50,7 +51,14 @@ func get_weapon_item(item: Weapon) -> Dictionary:
 	
 func _on_shoot_pressed() -> void:
 	inventory["weapon"][weapon_pointer]["available_ammo"] -= 1
+	
+	if inventory["weapon"][weapon_pointer]["available_ammo"] < 0:
+		inventory["weapon"][weapon_pointer]["available_ammo"] = inventory["weapon"][weapon_pointer]["item"].weapon_data.max_ammo
+	
 	Globals.emit_ammo_changed(inventory["weapon"][weapon_pointer]["available_ammo"])
+	
+func _on_reload_finshed(ammo: int) -> void:
+	inventory["weapon"][weapon_pointer]["available_ammo"] = ammo
 		
 	
 	

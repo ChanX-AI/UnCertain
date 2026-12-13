@@ -1,13 +1,13 @@
+AudioStreamPlayer2D
+Timer
 Label
 MarginContainer
 TextureRect
 Panel
 ProgressBar
-AudioStreamPlayer2D
 TileMapLayer
 AnimationPlayer
 Marker2D
-Timer
 CollisionShape2D
 Sprite2D
 Area2D
