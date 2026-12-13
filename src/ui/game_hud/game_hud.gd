@@ -54,3 +54,6 @@ func change_current_weapon_texture() -> void:
 	
 func _on_ammo_changed(ammo: int) -> void:
 	available_ammo_label.text = str(ammo)
+
+func _on_close_pressed() -> void:
+	GameManager.load_main_menu_screen()

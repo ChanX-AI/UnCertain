@@ -7,6 +7,7 @@
 [ext_resource type="FontFile" uid="uid://kfh6ooeul77g" path="res://assets/font/Bake Soda.otf" id="4_cti0d"]
 [ext_resource type="AudioStream" uid="uid://claaiarbxigv7" path="res://assets/audio/pickup.mp3" id="5_ox4us"]
 [ext_resource type="AudioStream" uid="uid://b81lp4rf3eojh" path="res://assets/audio/weapon-switch.mp3" id="6_ehw7q"]
+[ext_resource type="Texture2D" uid="uid://cg8i01i4vek32" path="res://assets/sprites/Spawn_mark.png" id="8_6mt3n"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_f5aph"]
 shader = ExtResource("3_f5aph")
@@ -211,4 +212,27 @@ max_polyphony = 2
 stream = ExtResource("6_ehw7q")
 volume_db = 10.0
 
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1749586674]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+
+[node name="Panel" type="Panel" parent="MarginContainer" unique_id=829908648]
+layout_mode = 2
+
+[node name="Close" type="TextureButton" parent="MarginContainer/Panel" unique_id=680846602]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("8_6mt3n")
+ignore_texture_size = true
+stretch_mode = 0
+
 [connection signal="pressed" from="WeaponSwitchButton/TextureButton" to="." method="_on_texture_button_pressed"]
+[connection signal="pressed" from="MarginContainer/Panel/Close" to="." method="_on_close_pressed"]

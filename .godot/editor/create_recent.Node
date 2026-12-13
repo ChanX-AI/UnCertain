@@ -1,8 +1,8 @@
-AudioStreamPlayer
 TextureButton
-Label
 Panel
 MarginContainer
+AudioStreamPlayer
+Label
 Control
 HBoxContainer
 VBoxContainer
@@ -12,4 +12,3 @@ Timer
 ProgressBar
 TileMapLayer
 AnimationPlayer
-Marker2D
