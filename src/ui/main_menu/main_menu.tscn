@@ -1,0 +1,237 @@
+[gd_scene format=3 uid="uid://d1h7m08b33n0q"]
+
+[ext_resource type="Texture2D" uid="uid://b3gb7j628l4s4" path="res://assets/sprites/main-menu-bg.png" id="1_2hyyg"]
+[ext_resource type="Script" uid="uid://bkxfaq4ufyoj0" path="res://src/ui/main_menu/main_menu.gd" id="1_hhctb"]
+[ext_resource type="Texture2D" uid="uid://1vjw23ywv825" path="res://assets/sprites/UnCertain-title.png" id="2_4ux21"]
+[ext_resource type="Texture2D" uid="uid://c3bs3votn200n" path="res://assets/sprites/multiplayer-btn.png" id="3_osdni"]
+[ext_resource type="Texture2D" uid="uid://bj0nodcsexisg" path="res://assets/sprites/play-with-friends-btn.png" id="4_3oi2e"]
+[ext_resource type="Texture2D" uid="uid://5kswyb05cjl4" path="res://assets/sprites/training-btn.png" id="5_vivct"]
+[ext_resource type="Texture2D" uid="uid://3k3fj8bcal8t" path="res://assets/sprites/UnCertain-logo.png" id="7_hhctb"]
+[ext_resource type="Texture2D" uid="uid://b2t3h5vbm7irj" path="res://assets/sprites/characters-btn.png" id="8_776kc"]
+[ext_resource type="Texture2D" uid="uid://p55wuwexc8qg" path="res://assets/sprites/weapons-btn.png" id="9_ctewx"]
+[ext_resource type="FontFile" uid="uid://kfh6ooeul77g" path="res://assets/font/Bake Soda.otf" id="10_uiflr"]
+[ext_resource type="Texture2D" uid="uid://cg8i01i4vek32" path="res://assets/sprites/Spawn_mark.png" id="11_odgsv"]
+[ext_resource type="AudioStream" uid="uid://d24vyvim7aov1" path="res://assets/audio/agerabeatz-gun-amp-gangsta-440379.mp3" id="12_odgsv"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vivct"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_73fpq"]
+atlas = ExtResource("3_osdni")
+region = Rect2(280, 96, 3552, 824)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_odgsv"]
+atlas = ExtResource("4_3oi2e")
+region = Rect2(576, 192, 2976, 680)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uiflr"]
+atlas = ExtResource("5_vivct")
+region = Rect2(584, 136, 2960, 760)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wkw2o"]
+atlas = ExtResource("8_776kc")
+region = Rect2(1016, 208, 2056, 664)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iibc5"]
+atlas = ExtResource("9_ctewx")
+region = Rect2(864, 136, 2384, 768)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_73fpq"]
+bg_color = Color(0.43529412, 0.37254903, 0.6039216, 0.8509804)
+
+[sub_resource type="LabelSettings" id="LabelSettings_s7wsd"]
+font = ExtResource("10_uiflr")
+font_size = 96
+font_color = Color(0.92156863, 0.8509804, 0.15686275, 1)
+
+[node name="MainMenu" type="Control" unique_id=1854048604]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hhctb")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1572071815]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_2hyyg")
+expand_mode = 1
+
+[node name="Panel" type="Panel" parent="." unique_id=1875563849]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_vivct")
+
+[node name="Title" type="TextureRect" parent="Panel" unique_id=1024935827]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -250.0
+offset_right = 250.0
+offset_bottom = 300.0
+grow_horizontal = 2
+texture = ExtResource("2_4ux21")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel" unique_id=1297669699]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_right = 400.0
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer" unique_id=240238797]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 32
+
+[node name="MultiplayerBtn" type="TextureButton" parent="Panel/MarginContainer/VBoxContainer" unique_id=589274488]
+custom_minimum_size = Vector2(300, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_73fpq")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="FriendsBtn" type="TextureButton" parent="Panel/MarginContainer/VBoxContainer" unique_id=2388405]
+custom_minimum_size = Vector2(300, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_odgsv")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="TrainingBtn" type="TextureButton" parent="Panel/MarginContainer/VBoxContainer" unique_id=33741593]
+custom_minimum_size = Vector2(400, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_uiflr")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Character" type="TextureButton" parent="Panel" unique_id=125368000]
+custom_minimum_size = Vector2(700, 500)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -125.0
+offset_top = -125.0
+offset_right = 125.0
+offset_bottom = 125.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("7_hhctb")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=2097275950]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+grow_vertical = 0
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1229014486]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="CharactersBtn" type="TextureButton" parent="MarginContainer/HBoxContainer" unique_id=368139990]
+custom_minimum_size = Vector2(300, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_wkw2o")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="WeaponsBtn" type="TextureButton" parent="MarginContainer/HBoxContainer" unique_id=2013256967]
+custom_minimum_size = Vector2(300, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_iibc5")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="UnavailableScreen" type="Control" parent="." unique_id=1796308929]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="UnavailableScreen" unique_id=431208594]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
+
+[node name="Panel" type="Panel" parent="UnavailableScreen/MarginContainer" unique_id=1880586628]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_73fpq")
+
+[node name="Label" type="Label" parent="UnavailableScreen/MarginContainer/Panel" unique_id=687708374]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -347.0
+offset_top = -117.5
+offset_right = 347.0
+offset_bottom = 117.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Coming Soon
+"
+label_settings = SubResource("LabelSettings_s7wsd")
+
+[node name="Close" type="TextureButton" parent="UnavailableScreen/MarginContainer" unique_id=1147238527]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+texture_normal = ExtResource("11_odgsv")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="GameMusic" type="AudioStreamPlayer" parent="." unique_id=1037864461]
+stream = ExtResource("12_odgsv")
+
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/MultiplayerBtn" to="." method="_on_multiplayer_btn_pressed"]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/FriendsBtn" to="." method="_on_friends_btn_pressed"]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/TrainingBtn" to="." method="_on_training_btn_pressed"]
+[connection signal="pressed" from="MarginContainer/HBoxContainer/CharactersBtn" to="." method="_on_characters_btn_pressed"]
+[connection signal="pressed" from="MarginContainer/HBoxContainer/WeaponsBtn" to="." method="_on_weapons_btn_pressed"]
+[connection signal="pressed" from="UnavailableScreen/MarginContainer/Close" to="." method="_on_close_pressed"]

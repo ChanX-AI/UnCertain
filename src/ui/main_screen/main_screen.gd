@@ -15,4 +15,4 @@ func _on_button_pressed() -> void:
                 }).catch(() => {});
             }
 		""")
-	GameManager.load_game()
+	GameManager.load_main_menu_screen()
