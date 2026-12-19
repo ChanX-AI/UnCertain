@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dimhkcc5pq1or"]
+
+[ext_resource type="PackedScene" uid="uid://co2vqpvn35gra" path="res://src/entities/entity.tscn" id="1_vg1v2"]
+[ext_resource type="Texture2D" uid="uid://d1ou504pylric" path="res://assets/sprites/Enemies/Enemy_1.png" id="2_i868r"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_w1tau"]
+radius = 30.066593
+
+[node name="Enemy" unique_id=1579212582 instance=ExtResource("1_vg1v2")]
+
+[node name="Sprite" parent="Visuals" parent_id_path=PackedInt32Array(2042014834) index="0" unique_id=914631749]
+texture = ExtResource("2_i868r")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=402457249]
+position = Vector2(-1, -48)
+shape = SubResource("CircleShape2D_w1tau")
+
+[node name="HurtBox" parent="." index="3" unique_id=486072437]
+position = Vector2(0, -47)
+shooter = "ENEMY"

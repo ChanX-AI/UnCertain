@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://c0crjjjwys1a8" path="res://src/weapon/sub_machine_gun.tscn" id="7_5kmgb"]
 [ext_resource type="PackedScene" uid="uid://ceha2kvqx56rh" path="res://src/weapon/rifle_ak.tscn" id="8_wg6dd"]
 [ext_resource type="PackedScene" uid="uid://bwr32mnk4w2uu" path="res://src/weapon/mp_40.tscn" id="9_hg6dy"]
+[ext_resource type="PackedScene" uid="uid://dimhkcc5pq1or" path="res://src/entities/enemy/enemy.tscn" id="10_ocs7n"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wg6dd"]
 texture = ExtResource("3_5kmgb")
@@ -210,17 +211,24 @@ position = Vector2(773, 1098)
 
 [node name="GameHUD" parent="CanvasLayer" unique_id=1120253077 instance=ExtResource("4_bsf3i")]
 
-[node name="Pistol" parent="." unique_id=486378128 instance=ExtResource("5_43c6p")]
+[node name="Weapons" type="Node2D" parent="." unique_id=2138228014]
+
+[node name="Pistol" parent="Weapons" unique_id=486378128 instance=ExtResource("5_43c6p")]
 position = Vector2(763, 936)
 
-[node name="Pistol2" parent="." unique_id=1184663217 instance=ExtResource("5_43c6p")]
+[node name="Pistol2" parent="Weapons" unique_id=1184663217 instance=ExtResource("5_43c6p")]
 position = Vector2(548, 925)
 
-[node name="SubMachineGun" parent="." unique_id=1369871061 instance=ExtResource("7_5kmgb")]
+[node name="SubMachineGun" parent="Weapons" unique_id=1369871061 instance=ExtResource("7_5kmgb")]
 position = Vector2(593, 1112)
 
-[node name="RifleAK" parent="." unique_id=1542047817 instance=ExtResource("8_wg6dd")]
+[node name="RifleAK" parent="Weapons" unique_id=1542047817 instance=ExtResource("8_wg6dd")]
 position = Vector2(700, 760)
 
-[node name="MP40" parent="." unique_id=1749803304 instance=ExtResource("9_hg6dy")]
+[node name="MP40" parent="Weapons" unique_id=1749803304 instance=ExtResource("9_hg6dy")]
 position = Vector2(455, 777)
+
+[node name="Enemie" type="Node2D" parent="." unique_id=1152279225]
+
+[node name="Enemy" parent="Enemie" unique_id=1959569180 instance=ExtResource("10_ocs7n")]
+position = Vector2(388, 1074)

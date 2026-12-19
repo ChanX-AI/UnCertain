@@ -39,3 +39,10 @@ script = ExtResource("5_ketdh")
 
 [node name="AnimationPlayer" parent="." index="6" unique_id=60740191]
 autoplay = &"move"
+
+[node name="HurtBox" parent="." index="7" unique_id=486072437]
+position = Vector2(1, -42)
+shooter = "PLAYER"
+
+[node name="HealthComponent" parent="." index="8" unique_id=1775705484]
+show_health_bar = true

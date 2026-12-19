@@ -70,7 +70,7 @@ func shoot_bullet() -> void:
 	var bullet: Bullet = BULLET.instantiate()
 	aim_pivot.add_child(bullet)
 	var dev_angle = deg_to_rad(randf_range(-weapon_data.deviation, weapon_data.deviation))
-	bullet.init(aim_pivot.global_position, aim_pivot.global_rotation + dev_angle, weapon_data.dist_range)
+	bullet.init(aim_pivot.global_position, aim_pivot.global_rotation + dev_angle, weapon_data.dist_range, weapon_data.damage)
 	fire_sound.play()
 
 func _on_fire_timer_timeout() -> void:

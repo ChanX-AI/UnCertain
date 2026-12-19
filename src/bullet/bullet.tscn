@@ -3,9 +3,8 @@
 [ext_resource type="Script" uid="uid://cvhojdjlr0w5k" path="res://src/bullet/bullet.gd" id="1_rdh5j"]
 [ext_resource type="Texture2D" uid="uid://ifi86c1m35yw" path="res://assets/sprites/Generated/bullet.png" id="2_rdh5j"]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_s7wsd"]
-radius = 12.0
-height = 26.0
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6gsgk"]
+size = Vector2(14, 4)
 
 [node name="Bullet" type="Area2D" unique_id=1586362045]
 top_level = true
@@ -17,6 +16,7 @@ scale = Vector2(0.01, 0.01)
 texture = ExtResource("2_rdh5j")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1532230437]
-shape = SubResource("CapsuleShape2D_s7wsd")
+position = Vector2(-1, 0)
+shape = SubResource("RectangleShape2D_6gsgk")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

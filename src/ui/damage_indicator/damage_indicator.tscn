@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://d3m3hg8twmnxo"]
+
+[ext_resource type="FontFile" uid="uid://kfh6ooeul77g" path="res://assets/font/Bake Soda.otf" id="1_07ib3"]
+[ext_resource type="Script" uid="uid://cff1yim3h38hy" path="res://src/ui/damage_indicator/damage.gd" id="1_iadgr"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_s7wsd"]
+font = ExtResource("1_07ib3")
+font_color = Color(0.74509805, 0.16078432, 0.1882353, 1)
+outline_size = 5
+outline_color = Color(0.06469653, 0.06469653, 0.06469653, 1)
+
+[node name="DamageIndicator" type="Control" unique_id=333699287]
+z_index = 10
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_iadgr")
+
+[node name="Damage" type="Label" parent="." unique_id=1077956690]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "0"
+label_settings = SubResource("LabelSettings_s7wsd")

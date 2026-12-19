@@ -1,11 +1,11 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1797159743
-export_presets.cfg::TextFile::-1::1797151818::0::1::::<><><>0<>0<><>::
+::res://::1797675212
+export_presets.cfg::TextFile::-1::1797162019::0::1::::<><><>0<>0<><>::
 game_manager.gd::GDScript::3971852711517327964::1797159743::0::1::::<>Node<><>0<>0<><>::
 icon.svg::CompressedTexture2D::7085967034585414841::1796550895::1796550984::1::::<><><>0<>0<>3d692e626d34576ba87bc1a5b333801c<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 README.md::TextFile::-1::1796550894::0::1::::<><><>0<>0<><>::
 ::res://assets/::1797146604
-::res://assets/audio/::1797159866
+::res://assets/audio/::1797159867
 agerabeatz-gun-amp-gangsta-440379.mp3::AudioStreamMP3::9115546816012517404::1797159866::1797159867::1::::<><><>0<>0<>d69da76ca8e7545e91028e8b2b759ad9<>res://.godot/imported/agerabeatz-gun-amp-gangsta-440379.mp3-0d4a89dff1b7857b80f2eff08ea89bc0.mp3str::
 ak-sound.mp3::AudioStreamMP3::320006606513230380::1797149199::1797149199::1::::<><><>0<>0<>c438371f63159980bbe21628d80360ff<>res://.godot/imported/ak-sound.mp3-b3e1cc68c6f4699ab669015976d90e20.mp3str::
 Bg Music.mp3::AudioStreamMP3::1088107525073116890::1796550894::1796550983::1::::<><><>0<>0<>e0e2e5704402699458858fa95335c1c4<>res://.godot/imported/Bg Music.mp3-893b440c6f160bedcdf17bfafe6469ab.mp3str::
@@ -115,14 +115,14 @@ WeaponSMG.png::CompressedTexture2D::6719343259487316355::1796550894::1796550984:
 tilemap_packed.png::CompressedTexture2D::5261357713576983829::1797078036::1797078036::1::::<><><>0<>0<>b7236250a00f0d140e8a7fed16996994<>res://.godot/imported/tilemap_packed.png-cd6ea3680ceffb2fc485d5a1f03a5113.ctex::
 ::res://autoloads/::1797150402
 globals.gd::GDScript::8097716962105509661::1797150402::0::1::::Global<>Node<><>0<>0<><>::
-::res://export/::1797151822
-index.apple-touch-icon.png::CompressedTexture2D::8293568491549632909::1797151822::1796561445::1::::<><><>0<>0<>5ff6a5c919fba592ae2ab9517dcf447c<>res://.godot/imported/index.apple-touch-icon.png-2786902287ee3c081d87ddba9fd253fe.ctex::
-index.icon.png::CompressedTexture2D::9087444148260648356::1797151822::1796561445::1::::<><><>0<>0<>fd57535035764f1545948eed6152eb99<>res://.godot/imported/index.icon.png-3b121a4922cb9cfa20e3529a349a6f72.ctex::
-index.png::CompressedTexture2D::9141159362225218410::1797151822::1797095112::1::::<><><>0<>0<>0d237e784410ed824f6c993d900ad08e<>res://.godot/imported/index.png-de14850a4c2320eaddca8799ea52db2b.ctex::
+::res://export/::1797162024
+index.apple-touch-icon.png::CompressedTexture2D::8293568491549632909::1797162024::1796561445::1::::<><><>0<>0<>5ff6a5c919fba592ae2ab9517dcf447c<>res://.godot/imported/index.apple-touch-icon.png-2786902287ee3c081d87ddba9fd253fe.ctex::
+index.icon.png::CompressedTexture2D::9087444148260648356::1797162024::1796561445::1::::<><><>0<>0<>fd57535035764f1545948eed6152eb99<>res://.godot/imported/index.icon.png-3b121a4922cb9cfa20e3529a349a6f72.ctex::
+index.png::CompressedTexture2D::9141159362225218410::1797162024::1797095112::1::::<><><>0<>0<>0d237e784410ed824f6c993d900ad08e<>res://.godot/imported/index.png-de14850a4c2320eaddca8799ea52db2b.ctex::
 ::res://resources/::1796550895
 ::res://resources/weapons/::1797150132
-fist.tres::Resource/WeaponData::7851683906533563577::1797148825::0::1::::<><><>0<>0<><>::uid://cyh23wqn8vcac::::res://assets/sprites/Weapons/Icons/weapon_punch_icon.png<>uid://c4eiqnqw1flkg::::res://resources/weapons/weapon_data.gd
 ak.tres::Resource/WeaponData::1376364736338407967::1797150132::0::1::::<><><>0<>0<><>::uid://yv74rwrcincl::::res://assets/sprites/Generated/AK-red.png<>uid://c4eiqnqw1flkg::::res://resources/weapons/weapon_data.gd
+fist.tres::Resource/WeaponData::7851683906533563577::1797148825::0::1::::<><><>0<>0<><>::uid://cyh23wqn8vcac::::res://assets/sprites/Weapons/Icons/weapon_punch_icon.png<>uid://c4eiqnqw1flkg::::res://resources/weapons/weapon_data.gd
 sub_machine_gun.tres::Resource/WeaponData::5654663560675276354::1797145071::0::1::::<><><>0<>0<><>::uid://c4eiqnqw1flkg::::res://resources/weapons/weapon_data.gd<>uid://5qsdr8kgiqe3::::res://assets/sprites/Weapons/Icons/weapon_smg_icon.png
 weapon_data.gd::GDScript::6817090361104946574::1797141671::0::1::::WeaponData<>Resource<><>0<>0<><>::
 weapon_pistol.tres::Resource/WeaponData::5951333478011268524::1797145052::0::1::::<><><>0<>0<><>::uid://ctbl7s5o37g7v::::res://assets/sprites/Weapons/Icons/weapon_pistol_icon.png<>uid://c4eiqnqw1flkg::::res://resources/weapons/weapon_data.gd
@@ -142,15 +142,15 @@ entity.tscn::PackedScene::5812527828149252970::1797072995::0::1::::<><><>0<>0<><
 player.gd::GDScript::3969154995336433775::1797077242::0::1::::Player<>CharacterBody2D<><>0<>0<><>::
 player.tscn::PackedScene::440021439246496572::1797140675::0::1::::<><><>0<>0<><>::uid://co2vqpvn35gra::::res://src/entities/entity.tscn<>uid://bwsxnxyq42jqd::::res://src/entities/player/player.gd<>uid://cproxhccob85g::::res://assets/sprites/Players/Player_1.png<>uid://b6myhh11yjx0q::::res://src/components/inventory/inventory.tscn<>uid://bp54j1m8pxfqh::::res://src/weapon/weapon_controller.gd
 ::res://src/ui/::1797152471
-::res://src/ui/game_hud/::1797145349
-game_hud.gd::GDScript::3949810635443214633::1797127049::0::1::::GameHUD<>Control<><>0<>0<><>::
-game_hud.tscn::PackedScene::8689210960950620915::1797145349::0::1::::<><><>0<>0<><>::uid://bwjk2lsaalcrh::::res://src/ui/game_hud/game_hud.gd<>uid://cyh23wqn8vcac::::res://assets/sprites/Weapons/Icons/weapon_punch_icon.png<>uid://ekolvjq05gg3::::res://shaders/gray_scale.gdshader<>uid://5qsdr8kgiqe3::::res://assets/sprites/Weapons/Icons/weapon_smg_icon.png<>uid://kfh6ooeul77g::::res://assets/font/Bake Soda.otf<>uid://claaiarbxigv7::::res://assets/audio/pickup.mp3<>uid://b81lp4rf3eojh::::res://assets/audio/weapon-switch.mp3
+::res://src/ui/game_hud/::1797161989
+game_hud.gd::GDScript::3949810635443214633::1797161989::0::1::::GameHUD<>Control<><>0<>0<><>::
+game_hud.tscn::PackedScene::8689210960950620915::1797161989::0::1::::<><><>0<>0<><>::uid://bwjk2lsaalcrh::::res://src/ui/game_hud/game_hud.gd<>uid://cyh23wqn8vcac::::res://assets/sprites/Weapons/Icons/weapon_punch_icon.png<>uid://ekolvjq05gg3::::res://shaders/gray_scale.gdshader<>uid://5qsdr8kgiqe3::::res://assets/sprites/Weapons/Icons/weapon_smg_icon.png<>uid://kfh6ooeul77g::::res://assets/font/Bake Soda.otf<>uid://claaiarbxigv7::::res://assets/audio/pickup.mp3<>uid://b81lp4rf3eojh::::res://assets/audio/weapon-switch.mp3<>uid://cg8i01i4vek32::::res://assets/sprites/Spawn_mark.png
 ::res://src/ui/load_screen/::1797094809
 loading_screen.gd::GDScript::4246513574295194997::1797093280::0::1::::<>Panel<><>0<>0<><>::
 loading_screen.tscn::PackedScene::6201343183704988201::1797094809::0::1::::<><><>0<>0<><>::uid://b1rbptu68oglh::::res://src/ui/load_screen/loading_screen.gd<>uid://c7hgvyp77cdfw::::res://assets/sprites/loading_image.png
-::res://src/ui/main_menu/::1797159787
-main_menu.tscn::PackedScene::9000588367388217750::1797159506::0::1::::<><><>0<>0<><>::uid://b3gb7j628l4s4::::res://assets/sprites/main-menu-bg.png<>uid://bkxfaq4ufyoj0::::res://src/ui/main_menu/main_menu.gd<>uid://1vjw23ywv825::::res://assets/sprites/UnCertain-title.png<>uid://c3bs3votn200n::::res://assets/sprites/multiplayer-btn.png<>uid://bj0nodcsexisg::::res://assets/sprites/play-with-friends-btn.png<>uid://5kswyb05cjl4::::res://assets/sprites/training-btn.png<>uid://3k3fj8bcal8t::::res://assets/sprites/UnCertain-logo.png<>uid://b2t3h5vbm7irj::::res://assets/sprites/characters-btn.png<>uid://p55wuwexc8qg::::res://assets/sprites/weapons-btn.png<>uid://kfh6ooeul77g::::res://assets/font/Bake Soda.otf<>uid://cg8i01i4vek32::::res://assets/sprites/Spawn_mark.png
-main_menu.gd::GDScript::3136094279469912403::1797159787::0::1::::<>Control<><>0<>0<><>::
+::res://src/ui/main_menu/::1797161623
+main_menu.gd::GDScript::3136094279469912403::1797159912::0::1::::<>Control<><>0<>0<><>::
+main_menu.tscn::PackedScene::9000588367388217750::1797161623::0::1::::<><><>0<>0<><>::uid://b3gb7j628l4s4::::res://assets/sprites/main-menu-bg.png<>uid://bkxfaq4ufyoj0::::res://src/ui/main_menu/main_menu.gd<>uid://1vjw23ywv825::::res://assets/sprites/UnCertain-title.png<>uid://c3bs3votn200n::::res://assets/sprites/multiplayer-btn.png<>uid://bj0nodcsexisg::::res://assets/sprites/play-with-friends-btn.png<>uid://5kswyb05cjl4::::res://assets/sprites/training-btn.png<>uid://3k3fj8bcal8t::::res://assets/sprites/UnCertain-logo.png<>uid://b2t3h5vbm7irj::::res://assets/sprites/characters-btn.png<>uid://p55wuwexc8qg::::res://assets/sprites/weapons-btn.png<>uid://kfh6ooeul77g::::res://assets/font/Bake Soda.otf<>uid://cg8i01i4vek32::::res://assets/sprites/Spawn_mark.png<>uid://d24vyvim7aov1::::res://assets/audio/agerabeatz-gun-amp-gangsta-440379.mp3
 ::res://src/ui/main_screen/::1797159787
 main_screen.gd::GDScript::1243972543460190685::1797159763::0::1::::<>Control<><>0<>0<><>::
 main_screen.tscn::PackedScene::399589987776290930::1797159787::0::1::::<><><>0<>0<><>::uid://kfh6ooeul77g::::res://assets/font/Bake Soda.otf<>uid://ryubthyonpp2::::res://src/ui/main_screen/main_screen.gd
@@ -160,9 +160,9 @@ weapon_pick_buton.tscn::PackedScene::2776641081880819104::1796550895::0::1::::<>
 ::res://src/weapon/::1797151271
 fist.tscn::PackedScene::4655743773747247580::1796664740::0::1::::<><><>0<>0<><>::uid://2d4va7qcd14f::::res://src/weapon/weapon_base.tscn<>uid://dj4oc7lnugqmr::::res://resources/weapons/fist.tres
 item_container.gd::GDScript::7351640536352650978::1796663237::0::1::::ItemContainer<>RefCounted<><>0<>0<><>::
+mp_40.tscn::PackedScene::3967418608638386600::1797151271::0::1::::<><><>0<>0<><>::uid://2d4va7qcd14f::::res://src/weapon/weapon_base.tscn<>uid://djaj5jwq3a0dl::::res://assets/sprites/Generated/MP40.png<>uid://c4eiqnqw1flkg::::res://resources/weapons/weapon_data.gd<>uid://c1bqqtw4ph6io::::res://assets/audio/mp40.mp3
 pistol.gd::GDScript::8636126488374218658::1797069319::0::1::::<>Weapon<><>0<>0<><>::
 pistol.tscn::PackedScene::4958917317909176863::1797087643::0::1::::<><><>0<>0<><>::uid://2d4va7qcd14f::::res://src/weapon/weapon_base.tscn<>uid://dvbn0hgkbp2k1::::res://src/weapon/pistol.gd<>uid://bbsd0o1wllf0p::::res://assets/sprites/Weapons/Range/WeaponPistol.png<>uid://cq14ufmv0ser1::::res://resources/weapons/weapon_pistol.tres<>uid://xnc1gt52w3ju::::res://assets/audio/pistol.mp3
-mp_40.tscn::PackedScene::3967418608638386600::1797151271::0::1::::<><><>0<>0<><>::uid://2d4va7qcd14f::::res://src/weapon/weapon_base.tscn<>uid://djaj5jwq3a0dl::::res://assets/sprites/Generated/MP40.png<>uid://c4eiqnqw1flkg::::res://resources/weapons/weapon_data.gd<>uid://c1bqqtw4ph6io::::res://assets/audio/mp40.mp3
 rifle_ak.tscn::PackedScene::5068096161085494501::1797149988::0::1::::<><><>0<>0<><>::uid://2d4va7qcd14f::::res://src/weapon/weapon_base.tscn<>uid://tuyr5gsspf24::::res://resources/weapons/ak.tres<>uid://yv74rwrcincl::::res://assets/sprites/Generated/AK-red.png<>uid://etapyevxwwxg::::res://assets/audio/ak-sound.mp3
 sub_machine_gun.tscn::PackedScene::6532739962513085209::1797088804::0::1::::<><><>0<>0<><>::uid://2d4va7qcd14f::::res://src/weapon/weapon_base.tscn<>uid://cmtfqn8s4oaac::::res://resources/weapons/sub_machine_gun.tres<>uid://c2y5upwgfl7p4::::res://assets/sprites/Weapons/Range/WeaponSMG.png<>uid://c7ge5maxlemtx::::res://assets/audio/rifle.mp3
 weapon.gd::GDScript::5218017079926102529::1797144991::0::1::::Weapon<>Node2D<><>0<>0<><>::

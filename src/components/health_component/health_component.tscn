@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://cws0b43qxle6g"]
+
+[ext_resource type="Script" uid="uid://bc7touc8b7q3o" path="res://src/components/health_component/health_component.gd" id="1_josl2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iadgr"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aqkao"]
+bg_color = Color(17.765293, 17.765293, 17.765293, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.029506551, 0.029506566, 0.029506514, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[node name="HealthComponent" type="Node2D" unique_id=1775705484]
+script = ExtResource("1_josl2")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=459313885]
+
+[node name="ProgressBar" type="ProgressBar" parent="CanvasLayer" unique_id=1515431918]
+anchors_preset = -1
+anchor_left = 0.3
+anchor_top = 0.9
+anchor_right = 0.7
+anchor_bottom = 0.95
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/background = SubResource("StyleBoxFlat_iadgr")
+theme_override_styles/fill = SubResource("StyleBoxFlat_aqkao")
+value = 100.0
+show_percentage = false

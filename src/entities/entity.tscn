@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://co2vqpvn35gra"]
 
 [ext_resource type="Texture2D" uid="uid://devt2xbk78rej" path="res://assets/sprites/shadow.png" id="1_2ol82"]
+[ext_resource type="PackedScene" uid="uid://cb0is2rrex6" path="res://src/components/hurt_box/hurt_box.tscn" id="2_led7y"]
+[ext_resource type="PackedScene" uid="uid://cws0b43qxle6g" path="res://src/components/health_component/health_component.tscn" id="3_gqnan"]
 
 [sub_resource type="Animation" id="Animation_gqnan"]
 length = 0.1
@@ -153,3 +155,8 @@ texture = ExtResource("1_2ol82")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=60740191]
 libraries/ = SubResource("AnimationLibrary_s1vgc")
 autoplay = &"idle"
+
+[node name="HurtBox" parent="." unique_id=486072437 node_paths=PackedStringArray("health_component") instance=ExtResource("2_led7y")]
+health_component = NodePath("../HealthComponent")
+
+[node name="HealthComponent" parent="." unique_id=1775705484 instance=ExtResource("3_gqnan")]
