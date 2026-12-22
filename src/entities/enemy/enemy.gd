@@ -5,7 +5,7 @@ extends CharacterBody2D
 
 @onready var sprite: Sprite2D = $Visuals/Sprite
 
-const SPEED: int = 100
+const SPEED: int = 180
 
 func _physics_process(_delta: float) -> void:
 	if player:

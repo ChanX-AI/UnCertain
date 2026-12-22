@@ -20,3 +20,6 @@ shape = SubResource("CircleShape2D_w1tau")
 [node name="HurtBox" parent="." index="3" unique_id=486072437]
 position = Vector2(0, -47)
 shooter = "ENEMY"
+
+[node name="HealthComponent" parent="." index="4" unique_id=1775705484]
+max_health = 200.0
