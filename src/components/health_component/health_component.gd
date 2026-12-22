@@ -14,9 +14,12 @@ func  _ready() -> void:
 	current_health = max_health
 	update_health_bar(current_health)
 	
-func take_damage(amount: float) -> void:
+func take_damage(amount: float = 0.4) -> void:
 	current_health = max(0, current_health - amount)
 	update_health_bar(current_health)
+	
+	if current_health <= 0:
+		get_parent().queue_free()
 	
 func heal(amount: float) -> void:
 	current_health = min(max_health, current_health + amount)

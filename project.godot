@@ -15,7 +15,7 @@ run/main_scene="uid://cul8hl63udyqr"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 boot_splash/bg_color=Color(0.60933006, 0.6093302, 0.60932994, 1)
 boot_splash/image="uid://bgg35gngrswu1"
-config/icon="res://icon.svg"
+config/icon="uid://dpxw8tsbgrfse"
 
 [autoload]
 

@@ -9,12 +9,12 @@
 script = ExtResource("3_b315n")
 name = "MP40"
 icon = ExtResource("2_t0f7g")
-damage = 20.0
 deviation = 2.165
 rate_of_fire = 70.0
 dist_range = 30.0
 weight = 20.0
 max_ammo = 38
+reload_time = 1.0
 metadata/_custom_type_script = "uid://c4eiqnqw1flkg"
 
 [node name="MP40" unique_id=486378128 instance=ExtResource("1_86pbr")]

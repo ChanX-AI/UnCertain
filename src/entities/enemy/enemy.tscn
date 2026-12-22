@@ -2,11 +2,13 @@
 
 [ext_resource type="PackedScene" uid="uid://co2vqpvn35gra" path="res://src/entities/entity.tscn" id="1_vg1v2"]
 [ext_resource type="Texture2D" uid="uid://d1ou504pylric" path="res://assets/sprites/Enemies/Enemy_1.png" id="2_i868r"]
+[ext_resource type="Script" uid="uid://dqnpufr8e501d" path="res://src/entities/enemy/enemy.gd" id="2_w1tau"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_w1tau"]
 radius = 30.066593
 
 [node name="Enemy" unique_id=1579212582 instance=ExtResource("1_vg1v2")]
+script = ExtResource("2_w1tau")
 
 [node name="Sprite" parent="Visuals" parent_id_path=PackedInt32Array(2042014834) index="0" unique_id=914631749]
 texture = ExtResource("2_i868r")

@@ -228,7 +228,28 @@ position = Vector2(700, 760)
 [node name="MP40" parent="Weapons" unique_id=1749803304 instance=ExtResource("9_hg6dy")]
 position = Vector2(455, 777)
 
-[node name="Enemie" type="Node2D" parent="." unique_id=1152279225]
+[node name="Enemies" type="Node2D" parent="." unique_id=1152279225]
 
-[node name="Enemy" parent="Enemie" unique_id=1959569180 instance=ExtResource("10_ocs7n")]
+[node name="Enemy" parent="Enemies" unique_id=1959569180 node_paths=PackedStringArray("player") instance=ExtResource("10_ocs7n")]
 position = Vector2(388, 1074)
+player = NodePath("../../Player")
+
+[node name="EnemySpawnTimer" type="Timer" parent="." unique_id=814220633]
+wait_time = 5.0
+autostart = true
+
+[node name="EnemySpawnLocations" type="Node2D" parent="." unique_id=1725660010]
+
+[node name="Position1" type="Marker2D" parent="EnemySpawnLocations" unique_id=957281710]
+position = Vector2(132, 296)
+
+[node name="Position2" type="Marker2D" parent="EnemySpawnLocations" unique_id=648698445]
+position = Vector2(65, 1295)
+
+[node name="Position3" type="Marker2D" parent="EnemySpawnLocations" unique_id=2029750933]
+position = Vector2(1400, 118)
+
+[node name="Position4" type="Marker2D" parent="EnemySpawnLocations" unique_id=1548791196]
+position = Vector2(556, 255)
+
+[connection signal="timeout" from="EnemySpawnTimer" to="." method="_on_enemy_spawn_timer_timeout"]

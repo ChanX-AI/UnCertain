@@ -1,4 +1,5 @@
 C:/Users/DELL/Documents/Godot/Brotato/export/
+res://assets/sprites/Players/
 res://src/ui/damage_indicator/
 res://src/entities/enemy/
 res://src/entities/
@@ -8,7 +9,6 @@ res://src/ui/main_menu/
 res://src/weapon/
 res://resources/weapons/
 res://assets/sprites/
-res://assets/sprites/Players/
 res://src/ui/load_screen/
 res://shaders/
 res://src/bullet/

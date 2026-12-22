@@ -1,5 +1,7 @@
-Label
+Marker2D
 Node2D
+Timer
+Label
 ProgressBar
 CanvasLayer
 Node
@@ -11,4 +13,3 @@ MarginContainer
 AudioStreamPlayer
 Control
 HBoxContainer
-VBoxContainer
