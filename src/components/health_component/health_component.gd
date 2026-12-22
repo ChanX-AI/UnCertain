@@ -14,7 +14,7 @@ func  _ready() -> void:
 	current_health = max_health
 	update_health_bar(current_health)
 	
-func take_damage(amount: float = 0.4) -> void:
+func take_damage(amount: float = 0.2) -> void:
 	current_health = max(0, current_health - amount)
 	update_health_bar(current_health)
 	
